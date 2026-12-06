@@ -1,0 +1,29 @@
+{
+  "desktopSha256": "92afefacad03aece4616f478c829c41d4ec2e48e8c67c924159eb8caf5611707",
+  "frames": 24145,
+  "fps": 60,
+  "voicePcmSha256": "6d04d8cdaacbde4ddb02e86a315aa1c40fb92561937d68038a04d60de036fba1",
+  "historicalChecks": {
+    "cadence-qa": {
+      "passed": true,
+      "scope": "Kiểm bản desktop đã duyệt trước khi dọn cây dự án."
+    },
+    "fullspeed-qa": {
+      "passed": true,
+      "scope": "Kiểm bản desktop đã duyệt trước khi dọn cây dự án."
+    },
+    "sound-qa": {
+      "passed": true,
+      "scope": "Kiểm bản desktop đã duyệt trước khi dọn cây dự án."
+    },
+    "voice-integrity": {
+      "passed": true,
+      "scope": "Kiểm bản desktop đã duyệt trước khi dọn cây dự án."
+    },
+    "coverage-qa": {
+      "passed": true,
+      "scope": "Kiểm bản desktop đã duyệt trước khi dọn cây dự án."
+    }
+  },
+  "userAccepted": true
+}

@@ -1,0 +1,12 @@
+node_modules/
+.cache/
+.venv/
+.remotion/
+.npm-cache/
+public/audio/generated/
+public/miniature/
+output/
+.env
+.env.*
+*.log
+__pycache__/

@@ -1,0 +1,50 @@
+{
+  "name": "phia-sau-nut-live",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^24.0.0 || ^26.0.0"
+  },
+  "scripts": {
+    "dev": "remotion studio src/index.ts --no-open",
+    "audio": "node scripts/pipeline.mjs audio",
+    "frames": "node scripts/render.mjs still",
+    "render:smoke": "node scripts/render.mjs smoke",
+    "render": "node scripts/render.mjs all",
+    "export": "node scripts/pipeline.mjs export",
+    "mobile": "node scripts/pipeline.mjs mobile",
+    "verify": "node scripts/verify.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node --test tests/*.test.mjs",
+    "audit:source": "node scripts/audit-source.mjs",
+    "assets": "node scripts/pipeline.mjs prepare",
+    "preview": "node scripts/preview.mjs",
+    "format": "prettier --write src scripts tests config references *.json *.ts *.mjs",
+    "verify:playback": "node scripts/playback-qa.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.547",
+    "@remotion/fonts": "4.0.547",
+    "@remotion/media": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.170.0",
+    "eslint": "10.16.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "@remotion/bundler": "4.0.547",
+    "prettier": "3.8.1"
+  },
+  "description": "Phim giải thích livestream bằng thế giới 3D Tilt-Shift Miniature dựng bằng mã."
+}

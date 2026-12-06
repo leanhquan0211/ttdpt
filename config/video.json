@@ -1,0 +1,24 @@
+{
+  "title": "PHÍA SAU NÚT LIVE",
+  "composition": "LiveMiniature60",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "sampleRate": 48000,
+  "voice": "audio/source/ngoc-linh.flac",
+  "master": "audio/generated/master.wav",
+  "outputDirectory": "output/final/miniature",
+  "desktopName": "PHIA-SAU-NUT-LIVE-TILT-SHIFT-NGOCLINH-60FPS.mp4",
+  "mobileName": "PHIA-SAU-NUT-LIVE-TILT-SHIFT-NGOCLINH-MOBILE.mp4",
+  "credits": {
+    "project": "Project 1 · Công nghệ truyền thông đa phương tiện",
+    "institution": "Nhóm 6 · Trường Đại học Công nghệ Thông tin",
+    "group": "NHÓM 6",
+    "members": [
+      "Lê Anh Quân · 23521254",
+      "Trương Trọng Phúc · 23521225",
+      "Phạm Tân Thành Nam · 23520985"
+    ],
+    "voice": "Lời bình: Ngọc Linh · VieNeu"
+  }
+}

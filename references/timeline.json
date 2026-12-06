@@ -1,0 +1,3394 @@
+{
+  "scenes": [
+    {
+      "id": "01",
+      "title": "MỘT CÚ NHẤN, CẢ MỘT HỆ THỐNG",
+      "from": 0,
+      "duration": 1504,
+      "cues": [
+        {
+          "id": "scene-01-line-01",
+          "displayText": "Một cú nhấn nút Live.",
+          "lines": ["Một cú nhấn nút Live."],
+          "from": 0,
+          "duration": 172,
+          "captionFrom": 49,
+          "captionTo": 106
+        },
+        {
+          "id": "scene-01-line-02",
+          "displayText": "Chỉ trong vài giây, người ở một thành phố khác có thể nhìn thấy hình ảnh, nghe giọng nói và gửi phản hồi đến bạn.",
+          "lines": [
+            "Chỉ trong vài giây, người ở một thành phố khác có thể nhìn",
+            "thấy hình ảnh, nghe giọng nói và gửi phản hồi đến bạn."
+          ],
+          "from": 172,
+          "duration": 413,
+          "captionFrom": 186,
+          "captionTo": 516
+        },
+        {
+          "id": "scene-01-line-03",
+          "displayText": "Nhưng phía sau nút bấm đơn giản ấy là cả một hệ thống công nghệ.",
+          "lines": [
+            "Nhưng phía sau nút bấm đơn giản ấy là cả một hệ thống công nghệ."
+          ],
+          "from": 585,
+          "duration": 262,
+          "captionFrom": 603,
+          "captionTo": 790
+        },
+        {
+          "id": "scene-01-line-04",
+          "displayText": "Từ thu nhận tín hiệu, mã hóa, truyền lên máy chủ, phân phối qua mạng… cho đến khi hình ảnh xuất hiện trên màn hình của người xem.",
+          "lines": [
+            "Từ thu nhận tín hiệu, mã hóa, truyền lên máy chủ, phân phối qua",
+            "mạng… cho đến khi hình ảnh xuất hiện trên màn hình của người xem."
+          ],
+          "from": 847,
+          "duration": 472,
+          "captionFrom": 862,
+          "captionTo": 1251
+        },
+        {
+          "id": "scene-01-line-05",
+          "displayText": "Hãy cùng lần theo hành trình đó.",
+          "lines": ["Hãy cùng lần theo hành trình đó."],
+          "from": 1319,
+          "duration": 185,
+          "captionFrom": 1332,
+          "captionTo": 1418
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "THU NHẬN TÍN HIỆU",
+      "from": 1504,
+      "duration": 1883,
+      "cues": [
+        {
+          "id": "scene-02-line-01",
+          "displayText": "Ở đầu nguồn, camera biến ánh sáng thành các khung hình số.",
+          "lines": [
+            "Ở đầu nguồn, camera biến ánh sáng thành các khung hình số."
+          ],
+          "from": 0,
+          "duration": 262,
+          "captionFrom": 16,
+          "captionTo": 205
+        },
+        {
+          "id": "scene-02-line-02",
+          "displayText": "Microphone biến dao động của không khí thành tín hiệu âm thanh, sau đó bộ chuyển đổi số hóa tín hiệu đó thành dữ liệu.",
+          "lines": [
+            "Microphone biến dao động của không khí thành tín hiệu âm",
+            "thanh, sau đó bộ chuyển đổi số hóa tín hiệu đó thành dữ liệu."
+          ],
+          "from": 262,
+          "duration": 444,
+          "captionFrom": 278,
+          "captionTo": 639
+        },
+        {
+          "id": "scene-02-line-03",
+          "displayText": "Mỗi giây, video tạo ra hàng chục hoặc hàng trăm khung hình.",
+          "lines": [
+            "Mỗi giây, video tạo ra hàng chục hoặc hàng trăm khung hình."
+          ],
+          "from": 706,
+          "duration": 271,
+          "captionFrom": 722,
+          "captionTo": 914
+        },
+        {
+          "id": "scene-02-line-04",
+          "displayText": "Âm thanh cũng được lấy mẫu liên tục để có thể lưu trữ và xử lý.",
+          "lines": [
+            "Âm thanh cũng được lấy mẫu liên tục để có thể lưu trữ và xử lý."
+          ],
+          "from": 977,
+          "duration": 289,
+          "captionFrom": 993,
+          "captionTo": 1205
+        },
+        {
+          "id": "scene-02-line-05",
+          "displayText": "Lúc này, dữ liệu có thể rất lớn.",
+          "lines": ["Lúc này, dữ liệu có thể rất lớn."],
+          "from": 1266,
+          "duration": 203,
+          "captionFrom": 1281,
+          "captionTo": 1401
+        },
+        {
+          "id": "scene-02-line-06",
+          "displayText": "Nếu gửi nguyên bản qua Internet, băng thông và độ ổn định của đường truyền sẽ nhanh chóng trở thành vấn đề.",
+          "lines": [
+            "Nếu gửi nguyên bản qua Internet, băng thông và độ ổn",
+            "định của đường truyền sẽ nhanh chóng trở thành vấn đề."
+          ],
+          "from": 1469,
+          "duration": 414,
+          "captionFrom": 1485,
+          "captionTo": 1795
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "ENCODER VÀ NÉN DỮ LIỆU",
+      "from": 3387,
+      "duration": 2444,
+      "cues": [
+        {
+          "id": "scene-03-line-01",
+          "displayText": "Để dữ liệu có thể truyền đi hiệu quả, hệ thống cần một encoder.",
+          "lines": [
+            "Để dữ liệu có thể truyền đi hiệu quả, hệ thống cần một encoder."
+          ],
+          "from": 0,
+          "duration": 285,
+          "captionFrom": 16,
+          "captionTo": 222
+        },
+        {
+          "id": "scene-03-line-02",
+          "displayText": "Encoder xử lý hình ảnh và âm thanh, nén dữ liệu, kiểm soát độ phân giải, frame rate và bitrate.",
+          "lines": [
+            "Encoder xử lý hình ảnh và âm thanh, nén dữ liệu,",
+            "kiểm soát độ phân giải, frame rate và bitrate."
+          ],
+          "from": 285,
+          "duration": 394,
+          "captionFrom": 301,
+          "captionTo": 615
+        },
+        {
+          "id": "scene-03-line-03",
+          "displayText": "H.264, H.265 hay AV1 là những ví dụ về codec video.",
+          "lines": ["H.264, H.265 hay AV1 là những ví dụ về codec video."],
+          "from": 679,
+          "duration": 380,
+          "captionFrom": 692,
+          "captionTo": 998
+        },
+        {
+          "id": "scene-03-line-04",
+          "displayText": "AAC là một codec âm thanh thường gặp.",
+          "lines": ["AAC là một codec âm thanh thường gặp."],
+          "from": 1059,
+          "duration": 230,
+          "captionFrom": 1075,
+          "captionTo": 1230
+        },
+        {
+          "id": "scene-03-line-05",
+          "displayText": "Codec mô tả cách dữ liệu được nén và giải mã.",
+          "lines": ["Codec mô tả cách dữ liệu được nén và giải mã."],
+          "from": 1289,
+          "duration": 226,
+          "captionFrom": 1304,
+          "captionTo": 1452
+        },
+        {
+          "id": "scene-03-line-06",
+          "displayText": "Nó không phải giao thức truyền tải.",
+          "lines": ["Nó không phải giao thức truyền tải."],
+          "from": 1515,
+          "duration": 176,
+          "captionFrom": 1535,
+          "captionTo": 1628
+        },
+        {
+          "id": "scene-03-line-07",
+          "displayText": "Mục tiêu của quá trình này là giữ chất lượng đủ tốt, nhưng giảm dung lượng để đường truyền có thể mang dữ liệu liên tục.",
+          "lines": [
+            "Mục tiêu của quá trình này là giữ chất lượng đủ tốt, nhưng",
+            "giảm dung lượng để đường truyền có thể mang dữ liệu liên tục."
+          ],
+          "from": 1691,
+          "duration": 412,
+          "captionFrom": 1707,
+          "captionTo": 2041
+        },
+        {
+          "id": "scene-03-line-08",
+          "displayText": "Đây là một trong những bước quan trọng nhất quyết định chất lượng hình ảnh mà người xem nhận được.",
+          "lines": [
+            "Đây là một trong những bước quan trọng nhất quyết",
+            "định chất lượng hình ảnh mà người xem nhận được."
+          ],
+          "from": 2103,
+          "duration": 341,
+          "captionFrom": 2119,
+          "captionTo": 2355
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "ĐƯA STREAM LÊN INTERNET",
+      "from": 5831,
+      "duration": 2103,
+      "cues": [
+        {
+          "id": "scene-04-line-01",
+          "displayText": "Khi đã được mã hóa, stream cần rời máy của người phát và đi đến hệ thống tiếp nhận của nền tảng.",
+          "lines": [
+            "Khi đã được mã hóa, stream cần rời máy của người",
+            "phát và đi đến hệ thống tiếp nhận của nền tảng."
+          ],
+          "from": 0,
+          "duration": 362,
+          "captionFrom": 13,
+          "captionTo": 298
+        },
+        {
+          "id": "scene-04-line-02",
+          "displayText": "RTMP là một giao thức phổ biến trong nhiều luồng gửi video đến máy chủ tiếp nhận.",
+          "lines": [
+            "RTMP là một giao thức phổ biến trong nhiều",
+            "luồng gửi video đến máy chủ tiếp nhận."
+          ],
+          "from": 362,
+          "duration": 331,
+          "captionFrom": 377,
+          "captionTo": 627
+        },
+        {
+          "id": "scene-04-line-03",
+          "displayText": "RTMPS bổ sung lớp bảo vệ bằng TLS cho kết nối.",
+          "lines": ["RTMPS bổ sung lớp bảo vệ bằng TLS cho kết nối."],
+          "from": 693,
+          "duration": 289,
+          "captionFrom": 708,
+          "captionTo": 918
+        },
+        {
+          "id": "scene-04-line-04",
+          "displayText": "Trong các workflow chuyên nghiệp, SRT thường được sử dụng để truyền tín hiệu qua mạng khó đoán, nhờ cơ chế xử lý mất gói và jitter.",
+          "lines": [
+            "Trong các workflow chuyên nghiệp, SRT thường được sử dụng để truyền",
+            "tín hiệu qua mạng khó đoán, nhờ cơ chế xử lý mất gói và jitter."
+          ],
+          "from": 982,
+          "duration": 554,
+          "captionFrom": 995,
+          "captionTo": 1476
+        },
+        {
+          "id": "scene-04-line-05",
+          "displayText": "Tuy nhiên, các giao thức này không thể thay thế nhau trong mọi tình huống.",
+          "lines": [
+            "Tuy nhiên, các giao thức này không thể thay thế nhau trong mọi tình huống."
+          ],
+          "from": 1536,
+          "duration": 285,
+          "captionFrom": 1549,
+          "captionTo": 1760
+        },
+        {
+          "id": "scene-04-line-06",
+          "displayText": "Mỗi nền tảng và hệ thống truyền dẫn sẽ có cách tiếp nhận riêng.",
+          "lines": [
+            "Mỗi nền tảng và hệ thống truyền dẫn sẽ có cách tiếp nhận riêng."
+          ],
+          "from": 1821,
+          "duration": 282,
+          "captionFrom": 1838,
+          "captionTo": 2017
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "INGEST SERVER",
+      "from": 7934,
+      "duration": 1778,
+      "cues": [
+        {
+          "id": "scene-05-line-01",
+          "displayText": "Ở điểm tiếp nhận, ingest server nhận dữ liệu từ người phát.",
+          "lines": [
+            "Ở điểm tiếp nhận, ingest server nhận dữ liệu từ người phát."
+          ],
+          "from": 0,
+          "duration": 253,
+          "captionFrom": 16,
+          "captionTo": 193
+        },
+        {
+          "id": "scene-05-line-02",
+          "displayText": "Hệ thống kiểm tra quyền kết nối hoặc stream key, theo dõi trạng thái tín hiệu và chuyển luồng vào các bước xử lý tiếp theo.",
+          "lines": [
+            "Hệ thống kiểm tra quyền kết nối hoặc stream key, theo dõi trạng",
+            "thái tín hiệu và chuyển luồng vào các bước xử lý tiếp theo."
+          ],
+          "from": 253,
+          "duration": 447,
+          "captionFrom": 269,
+          "captionTo": 637
+        },
+        {
+          "id": "scene-05-line-03",
+          "displayText": "Nếu bitrate đột ngột giảm, dữ liệu đến trễ hoặc kết nối bị gián đoạn, nền tảng có thể đưa ra cảnh báo.",
+          "lines": [
+            "Nếu bitrate đột ngột giảm, dữ liệu đến trễ hoặc kết",
+            "nối bị gián đoạn, nền tảng có thể đưa ra cảnh báo."
+          ],
+          "from": 700,
+          "duration": 412,
+          "captionFrom": 716,
+          "captionTo": 1053
+        },
+        {
+          "id": "scene-05-line-04",
+          "displayText": "Vì vậy, người vận hành không chỉ nhìn hình ảnh trên màn hình preview.",
+          "lines": [
+            "Vì vậy, người vận hành không chỉ nhìn hình ảnh trên màn hình preview."
+          ],
+          "from": 1112,
+          "duration": 271,
+          "captionFrom": 1125,
+          "captionTo": 1318
+        },
+        {
+          "id": "scene-05-line-05",
+          "displayText": "Họ còn theo dõi stream health, tốc độ gửi, chất lượng âm thanh và độ ổn định của đường truyền.",
+          "lines": [
+            "Họ còn theo dõi stream health, tốc độ gửi, chất",
+            "lượng âm thanh và độ ổn định của đường truyền."
+          ],
+          "from": 1383,
+          "duration": 395,
+          "captionFrom": 1402,
+          "captionTo": 1689
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "TRANSCODING VÀ CÁC PHIÊN BẢN CHẤT LƯỢNG",
+      "from": 9712,
+      "duration": 1906,
+      "cues": [
+        {
+          "id": "scene-06-line-01",
+          "displayText": "Để phục vụ nhiều thiết bị và nhiều điều kiện mạng, hệ thống có thể tạo ra nhiều phiên bản của cùng một chương trình.",
+          "lines": [
+            "Để phục vụ nhiều thiết bị và nhiều điều kiện mạng, hệ thống",
+            "có thể tạo ra nhiều phiên bản của cùng một chương trình."
+          ],
+          "from": 0,
+          "duration": 399,
+          "captionFrom": 16,
+          "captionTo": 334
+        },
+        {
+          "id": "scene-06-line-02",
+          "displayText": "Một phiên bản chất lượng cao dành cho mạng tốt.",
+          "lines": ["Một phiên bản chất lượng cao dành cho mạng tốt."],
+          "from": 399,
+          "duration": 208,
+          "captionFrom": 415,
+          "captionTo": 540
+        },
+        {
+          "id": "scene-06-line-03",
+          "displayText": "Một phiên bản trung bình phù hợp với điện thoại.",
+          "lines": ["Một phiên bản trung bình phù hợp với điện thoại."],
+          "from": 607,
+          "duration": 199,
+          "captionFrom": 627,
+          "captionTo": 744
+        },
+        {
+          "id": "scene-06-line-04",
+          "displayText": "Và một phiên bản nhẹ hơn dành cho kết nối yếu.",
+          "lines": ["Và một phiên bản nhẹ hơn dành cho kết nối yếu."],
+          "from": 806,
+          "duration": 222,
+          "captionFrom": 822,
+          "captionTo": 962
+        },
+        {
+          "id": "scene-06-line-05",
+          "displayText": "Quá trình chuyển mã này gọi là transcoding.",
+          "lines": ["Quá trình chuyển mã này gọi là transcoding."],
+          "from": 1028,
+          "duration": 230,
+          "captionFrom": 1044,
+          "captionTo": 1196
+        },
+        {
+          "id": "scene-06-line-06",
+          "displayText": "Các phiên bản cùng kể một nội dung, nhưng có bitrate, độ phân giải và chất lượng khác nhau.",
+          "lines": [
+            "Các phiên bản cùng kể một nội dung, nhưng có",
+            "bitrate, độ phân giải và chất lượng khác nhau."
+          ],
+          "from": 1258,
+          "duration": 339,
+          "captionFrom": 1271,
+          "captionTo": 1532
+        },
+        {
+          "id": "scene-06-line-07",
+          "displayText": "Nhờ vậy, người xem không nhất thiết phải nhận cùng một phiên bản video.",
+          "lines": [
+            "Nhờ vậy, người xem không nhất thiết phải nhận cùng một phiên bản video."
+          ],
+          "from": 1597,
+          "duration": 309,
+          "captionFrom": 1610,
+          "captionTo": 1819
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "HLS VÀ CÁCH STREAM ĐƯỢC ĐÓNG GÓI",
+      "from": 11618,
+      "duration": 1954,
+      "cues": [
+        {
+          "id": "scene-07-line-01",
+          "displayText": "Đến bước phân phối, một công nghệ phổ biến là HLS, viết tắt của HTTP Live Streaming.",
+          "lines": [
+            "Đến bước phân phối, một công nghệ phổ biến",
+            "là HLS, viết tắt của HTTP Live Streaming."
+          ],
+          "from": 0,
+          "duration": 385,
+          "captionFrom": 16,
+          "captionTo": 328
+        },
+        {
+          "id": "scene-07-line-02",
+          "displayText": "Thay vì gửi một luồng video dài theo một cách duy nhất, hệ thống chia nội dung thành những đoạn media ngắn.",
+          "lines": [
+            "Thay vì gửi một luồng video dài theo một cách duy nhất,",
+            "hệ thống chia nội dung thành những đoạn media ngắn."
+          ],
+          "from": 385,
+          "duration": 385,
+          "captionFrom": 400,
+          "captionTo": 706
+        },
+        {
+          "id": "scene-07-line-03",
+          "displayText": "Sau đó, nó tạo một playlist, thường có dạng M3U8, để trình phát biết đoạn nào cần tải và theo thứ tự nào.",
+          "lines": [
+            "Sau đó, nó tạo một playlist, thường có dạng M3U8, để",
+            "trình phát biết đoạn nào cần tải và theo thứ tự nào."
+          ],
+          "from": 770,
+          "duration": 445,
+          "captionFrom": 783,
+          "captionTo": 1151
+        },
+        {
+          "id": "scene-07-line-04",
+          "displayText": "Người xem tải các đoạn video qua HTTP rồi phát nối tiếp như một dòng nội dung liên tục.",
+          "lines": [
+            "Người xem tải các đoạn video qua HTTP rồi",
+            "phát nối tiếp như một dòng nội dung liên tục."
+          ],
+          "from": 1215,
+          "duration": 367,
+          "captionFrom": 1231,
+          "captionTo": 1518
+        },
+        {
+          "id": "scene-07-line-05",
+          "displayText": "Việc chia nhỏ này giúp hệ thống phân phối, lưu đệm và chuyển đổi chất lượng linh hoạt hơn.",
+          "lines": [
+            "Việc chia nhỏ này giúp hệ thống phân phối, lưu",
+            "đệm và chuyển đổi chất lượng linh hoạt hơn."
+          ],
+          "from": 1582,
+          "duration": 372,
+          "captionFrom": 1595,
+          "captionTo": 1872
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "CDN VÀ PHÂN PHỐI ĐẾN NGƯỜI XEM",
+      "from": 13572,
+      "duration": 1767,
+      "cues": [
+        {
+          "id": "scene-08-line-01",
+          "displayText": "Nếu hàng nghìn hay hàng triệu người cùng xem, máy chủ gốc không thể tự gửi toàn bộ dữ liệu đến từng người một cách hiệu quả.",
+          "lines": [
+            "Nếu hàng nghìn hay hàng triệu người cùng xem, máy chủ gốc không",
+            "thể tự gửi toàn bộ dữ liệu đến từng người một cách hiệu quả."
+          ],
+          "from": 0,
+          "duration": 435,
+          "captionFrom": 20,
+          "captionTo": 371
+        },
+        {
+          "id": "scene-08-line-02",
+          "displayText": "Đây là lúc CDN, hay mạng phân phối nội dung, phát huy vai trò.",
+          "lines": [
+            "Đây là lúc CDN, hay mạng phân phối nội dung, phát huy vai trò."
+          ],
+          "from": 435,
+          "duration": 303,
+          "captionFrom": 455,
+          "captionTo": 672
+        },
+        {
+          "id": "scene-08-line-03",
+          "displayText": "CDN có nhiều điểm phân phối nằm ở những vị trí khác nhau.",
+          "lines": [
+            "CDN có nhiều điểm phân phối nằm ở những vị trí khác nhau."
+          ],
+          "from": 738,
+          "duration": 290,
+          "captionFrom": 754,
+          "captionTo": 962
+        },
+        {
+          "id": "scene-08-line-04",
+          "displayText": "Nội dung được chuyển đến hoặc lưu tại các điểm biên, rồi phục vụ người xem từ vị trí phù hợp.",
+          "lines": [
+            "Nội dung được chuyển đến hoặc lưu tại các điểm",
+            "biên, rồi phục vụ người xem từ vị trí phù hợp."
+          ],
+          "from": 1028,
+          "duration": 376,
+          "captionFrom": 1042,
+          "captionTo": 1339
+        },
+        {
+          "id": "scene-08-line-05",
+          "displayText": "Nhờ vậy, tải trên máy chủ gốc giảm xuống và thời gian chờ có thể ngắn hơn.",
+          "lines": [
+            "Nhờ vậy, tải trên máy chủ gốc giảm xuống và thời gian chờ có thể ngắn hơn."
+          ],
+          "from": 1404,
+          "duration": 363,
+          "captionFrom": 1423,
+          "captionTo": 1684
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "ADAPTIVE BITRATE STREAMING",
+      "from": 15339,
+      "duration": 1921,
+      "cues": [
+        {
+          "id": "scene-09-line-01",
+          "displayText": "Vậy ai quyết định người xem nhận bản chất lượng nào?",
+          "lines": ["Vậy ai quyết định người xem nhận bản chất lượng nào?"],
+          "from": 0,
+          "duration": 217,
+          "captionFrom": 16,
+          "captionTo": 153
+        },
+        {
+          "id": "scene-09-line-02",
+          "displayText": "Trong adaptive bitrate streaming, trình phát liên tục quan sát tốc độ tải, lượng dữ liệu trong buffer và tình trạng phát.",
+          "lines": [
+            "Trong adaptive bitrate streaming, trình phát liên tục quan",
+            "sát tốc độ tải, lượng dữ liệu trong buffer và tình trạng phát."
+          ],
+          "from": 217,
+          "duration": 453,
+          "captionFrom": 234,
+          "captionTo": 607
+        },
+        {
+          "id": "scene-09-line-03",
+          "displayText": "Khi mạng đủ nhanh, nó có thể chọn bản bitrate cao hơn.",
+          "lines": ["Khi mạng đủ nhanh, nó có thể chọn bản bitrate cao hơn."],
+          "from": 670,
+          "duration": 258,
+          "captionFrom": 686,
+          "captionTo": 865
+        },
+        {
+          "id": "scene-09-line-04",
+          "displayText": "Khi mạng chậm hoặc buffer sắp cạn, nó chuyển xuống bản nhẹ hơn.",
+          "lines": [
+            "Khi mạng chậm hoặc buffer sắp cạn, nó chuyển xuống bản nhẹ hơn."
+          ],
+          "from": 928,
+          "duration": 295,
+          "captionFrom": 941,
+          "captionTo": 1162
+        },
+        {
+          "id": "scene-09-line-05",
+          "displayText": "Đây là Adaptive Bitrate Streaming, thường gọi tắt là A B R.",
+          "lines": [
+            "Đây là Adaptive Bitrate Streaming, thường gọi tắt là A B R."
+          ],
+          "from": 1223,
+          "duration": 294,
+          "captionFrom": 1241,
+          "captionTo": 1454
+        },
+        {
+          "id": "scene-09-line-06",
+          "displayText": "Người xem có thể thấy chất lượng thay đổi, nhưng mục tiêu chính là tránh đứng hình và giữ dòng phát ổn định.",
+          "lines": [
+            "Người xem có thể thấy chất lượng thay đổi, nhưng mục",
+            "tiêu chính là tránh đứng hình và giữ dòng phát ổn định."
+          ],
+          "from": 1517,
+          "duration": 404,
+          "captionFrom": 1533,
+          "captionTo": 1833
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "PLAYER VÀ QUÁ TRÌNH PHÁT LẠI",
+      "from": 17260,
+      "duration": 1652,
+      "cues": [
+        {
+          "id": "scene-10-line-01",
+          "displayText": "Cuối hành trình là player trên điện thoại, máy tính hoặc TV.",
+          "lines": [
+            "Cuối hành trình là player trên điện thoại, máy tính hoặc TV."
+          ],
+          "from": 0,
+          "duration": 274,
+          "captionFrom": 16,
+          "captionTo": 210
+        },
+        {
+          "id": "scene-10-line-02",
+          "displayText": "Player đọc playlist, tải các đoạn video, giải mã hình ảnh và âm thanh, đồng bộ chúng rồi đưa lên màn hình.",
+          "lines": [
+            "Player đọc playlist, tải các đoạn video, giải mã hình",
+            "ảnh và âm thanh, đồng bộ chúng rồi đưa lên màn hình."
+          ],
+          "from": 274,
+          "duration": 399,
+          "captionFrom": 290,
+          "captionTo": 606
+        },
+        {
+          "id": "scene-10-line-03",
+          "displayText": "Buffer giữ trước một lượng dữ liệu để bù cho những dao động của mạng.",
+          "lines": [
+            "Buffer giữ trước một lượng dữ liệu để bù cho những dao động của mạng."
+          ],
+          "from": 673,
+          "duration": 267,
+          "captionFrom": 686,
+          "captionTo": 875
+        },
+        {
+          "id": "scene-10-line-04",
+          "displayText": "Buffer lớn thường giúp phát ổn định hơn, nhưng có thể làm tăng độ trễ.",
+          "lines": [
+            "Buffer lớn thường giúp phát ổn định hơn, nhưng có thể làm tăng độ trễ."
+          ],
+          "from": 940,
+          "duration": 289,
+          "captionFrom": 955,
+          "captionTo": 1168
+        },
+        {
+          "id": "scene-10-line-05",
+          "displayText": "Bởi vậy, livestream luôn phải cân bằng giữa chất lượng hình ảnh, độ mượt và cảm giác gần thời gian thực.",
+          "lines": [
+            "Bởi vậy, livestream luôn phải cân bằng giữa chất lượng",
+            "hình ảnh, độ mượt và cảm giác gần thời gian thực."
+          ],
+          "from": 1229,
+          "duration": 423,
+          "captionFrom": 1244,
+          "captionTo": 1558
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "ĐỘ TRỄ VÀ SỰ CÂN BẰNG CỦA LIVESTREAM",
+      "from": 18912,
+      "duration": 1820,
+      "cues": [
+        {
+          "id": "scene-11-line-01",
+          "displayText": "Độ trễ còn phụ thuộc vào encoder, cách truyền, kích thước đoạn, quá trình xử lý trên server và buffer của player.",
+          "lines": [
+            "Độ trễ còn phụ thuộc vào encoder, cách truyền, kích thước",
+            "đoạn, quá trình xử lý trên server và buffer của player."
+          ],
+          "from": 0,
+          "duration": 453,
+          "captionFrom": 20,
+          "captionTo": 388
+        },
+        {
+          "id": "scene-11-line-02",
+          "displayText": "Với nội dung phát cho đông người, HLS và CDN giúp mở rộng quy mô.",
+          "lines": [
+            "Với nội dung phát cho đông người, HLS và CDN giúp mở rộng quy mô."
+          ],
+          "from": 453,
+          "duration": 357,
+          "captionFrom": 469,
+          "captionTo": 745
+        },
+        {
+          "id": "scene-11-line-03",
+          "displayText": "Với những ứng dụng cần tương tác hai chiều gần như tức thì, các công nghệ như WebRTC thường được cân nhắc.",
+          "lines": [
+            "Với những ứng dụng cần tương tác hai chiều gần như tức",
+            "thì, các công nghệ như WebRTC thường được cân nhắc."
+          ],
+          "from": 810,
+          "duration": 393,
+          "captionFrom": 826,
+          "captionTo": 1145
+        },
+        {
+          "id": "scene-11-line-04",
+          "displayText": "Không có một giao thức duy nhất phù hợp cho mọi mục đích.",
+          "lines": [
+            "Không có một giao thức duy nhất phù hợp cho mọi mục đích."
+          ],
+          "from": 1203,
+          "duration": 240,
+          "captionFrom": 1219,
+          "captionTo": 1373
+        },
+        {
+          "id": "scene-11-line-05",
+          "displayText": "Kiến trúc được lựa chọn theo yêu cầu về chất lượng, độ trễ, khả năng mở rộng và thiết bị.",
+          "lines": [
+            "Kiến trúc được lựa chọn theo yêu cầu về chất",
+            "lượng, độ trễ, khả năng mở rộng và thiết bị."
+          ],
+          "from": 1443,
+          "duration": 377,
+          "captionFrom": 1459,
+          "captionTo": 1734
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "KẾT LUẬN: PHÍA SAU NÚT LIVE",
+      "from": 20732,
+      "duration": 1913,
+      "cues": [
+        {
+          "id": "scene-12-line-01",
+          "displayText": "Vì vậy, nút Live không đơn giản là gửi hình ảnh lên Internet.",
+          "lines": [
+            "Vì vậy, nút Live không đơn giản là gửi hình ảnh lên Internet."
+          ],
+          "from": 0,
+          "duration": 267,
+          "captionFrom": 16,
+          "captionTo": 201
+        },
+        {
+          "id": "scene-12-line-02",
+          "displayText": "Nó khởi động một chuỗi công nghệ: camera và microphone thu tín hiệu, encoder nén dữ liệu, giao thức đưa stream đến hệ thống tiếp nhận,",
+          "lines": [
+            "Nó khởi động một chuỗi công nghệ: camera và microphone thu tín hiệu,",
+            "encoder nén dữ liệu, giao thức đưa stream đến hệ thống tiếp nhận,"
+          ],
+          "from": 267,
+          "duration": 503,
+          "captionFrom": 282,
+          "captionTo": 705
+        },
+        {
+          "id": "scene-12-line-03",
+          "displayText": "server xử lý, HLS đóng gói, CDN phân phối, và player tái tạo nội dung trên thiết bị người xem.",
+          "lines": [
+            "server xử lý, HLS đóng gói, CDN phân phối, và",
+            "player tái tạo nội dung trên thiết bị người xem."
+          ],
+          "from": 770,
+          "duration": 435,
+          "captionFrom": 783,
+          "captionTo": 1141
+        },
+        {
+          "id": "scene-12-line-04",
+          "displayText": "Khi hiểu từng mắt xích, chúng ta sẽ hiểu vì sao một buổi livestream có thể mượt mà, rõ nét và đến được với hàng nghìn người cùng lúc.",
+          "lines": [
+            "Khi hiểu từng mắt xích, chúng ta sẽ hiểu vì sao một buổi livestream",
+            "có thể mượt mà, rõ nét và đến được với hàng nghìn người cùng lúc."
+          ],
+          "from": 1205,
+          "duration": 476,
+          "captionFrom": 1223,
+          "captionTo": 1621
+        },
+        {
+          "id": "scene-12-line-05",
+          "displayText": "Đó chính là thế giới phía sau nút Live.",
+          "lines": ["Đó chính là thế giới phía sau nút Live."],
+          "from": 1681,
+          "duration": 232,
+          "captionFrom": 1698,
+          "captionTo": 1827
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "id": "scene-01-line-01",
+      "lines": ["Một cú nhấn nút Live."],
+      "from": 49,
+      "to": 106,
+      "text": "Một cú nhấn nút Live.",
+      "startMs": 820,
+      "endMs": 1760,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-01-line-02",
+      "lines": [
+        "Chỉ trong vài giây, người ở một thành phố khác có thể nhìn",
+        "thấy hình ảnh, nghe giọng nói và gửi phản hồi đến bạn."
+      ],
+      "from": 186,
+      "to": 516,
+      "text": "Chỉ trong vài giây, người ở một thành phố khác có thể nhìn thấy hình ảnh, nghe giọng nói và gửi phản hồi đến bạn.",
+      "startMs": 3101.6666666666665,
+      "endMs": 8591.666666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-01-line-03",
+      "lines": [
+        "Nhưng phía sau nút bấm đơn giản ấy là cả một hệ thống công nghệ."
+      ],
+      "from": 603,
+      "to": 790,
+      "text": "Nhưng phía sau nút bấm đơn giản ấy là cả một hệ thống công nghệ.",
+      "startMs": 10060,
+      "endMs": 13158.083333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-01-line-04",
+      "lines": [
+        "Từ thu nhận tín hiệu, mã hóa, truyền lên máy chủ, phân phối qua",
+        "mạng… cho đến khi hình ảnh xuất hiện trên màn hình của người xem."
+      ],
+      "from": 862,
+      "to": 1251,
+      "text": "Từ thu nhận tín hiệu, mã hóa, truyền lên máy chủ, phân phối qua mạng… cho đến khi hình ảnh xuất hiện trên màn hình của người xem.",
+      "startMs": 14381.666666666666,
+      "endMs": 20841.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-01-line-05",
+      "lines": ["Hãy cùng lần theo hành trình đó."],
+      "from": 1332,
+      "to": 1418,
+      "text": "Hãy cùng lần theo hành trình đó.",
+      "startMs": 22203.333333333332,
+      "endMs": 23633.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-02-line-01",
+      "lines": ["Ở đầu nguồn, camera biến ánh sáng thành các khung hình số."],
+      "from": 1520,
+      "to": 1709,
+      "text": "Ở đầu nguồn, camera biến ánh sáng thành các khung hình số.",
+      "startMs": 25341.666666666668,
+      "endMs": 28476.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-02-line-02",
+      "lines": [
+        "Microphone biến dao động của không khí thành tín hiệu âm",
+        "thanh, sau đó bộ chuyển đổi số hóa tín hiệu đó thành dữ liệu."
+      ],
+      "from": 1782,
+      "to": 2143,
+      "text": "Microphone biến dao động của không khí thành tín hiệu âm thanh, sau đó bộ chuyển đổi số hóa tín hiệu đó thành dữ liệu.",
+      "startMs": 29708.333333333332,
+      "endMs": 35703.333333333336,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-02-line-03",
+      "lines": ["Mỗi giây, video tạo ra hàng chục hoặc hàng trăm khung hình."],
+      "from": 2226,
+      "to": 2418,
+      "text": "Mỗi giây, video tạo ra hàng chục hoặc hàng trăm khung hình.",
+      "startMs": 37103.333333333336,
+      "endMs": 40298.333333333336,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-02-line-04",
+      "lines": [
+        "Âm thanh cũng được lấy mẫu liên tục để có thể lưu trữ và xử lý."
+      ],
+      "from": 2497,
+      "to": 2709,
+      "text": "Âm thanh cũng được lấy mẫu liên tục để có thể lưu trữ và xử lý.",
+      "startMs": 41630,
+      "endMs": 45145,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-02-line-05",
+      "lines": ["Lúc này, dữ liệu có thể rất lớn."],
+      "from": 2785,
+      "to": 2905,
+      "text": "Lúc này, dữ liệu có thể rất lớn.",
+      "startMs": 46431.666666666664,
+      "endMs": 48416.666666666664,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-02-line-06",
+      "lines": [
+        "Nếu gửi nguyên bản qua Internet, băng thông và độ ổn",
+        "định của đường truyền sẽ nhanh chóng trở thành vấn đề."
+      ],
+      "from": 2989,
+      "to": 3299,
+      "text": "Nếu gửi nguyên bản qua Internet, băng thông và độ ổn định của đường truyền sẽ nhanh chóng trở thành vấn đề.",
+      "startMs": 49820,
+      "endMs": 54975,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-03-line-01",
+      "lines": [
+        "Để dữ liệu có thể truyền đi hiệu quả, hệ thống cần một encoder."
+      ],
+      "from": 3403,
+      "to": 3609,
+      "text": "Để dữ liệu có thể truyền đi hiệu quả, hệ thống cần một encoder.",
+      "startMs": 56725,
+      "endMs": 60135,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-03-line-02",
+      "lines": [
+        "Encoder xử lý hình ảnh và âm thanh, nén dữ liệu,",
+        "kiểm soát độ phân giải, frame rate và bitrate."
+      ],
+      "from": 3688,
+      "to": 4002,
+      "text": "Encoder xử lý hình ảnh và âm thanh, nén dữ liệu, kiểm soát độ phân giải, frame rate và bitrate.",
+      "startMs": 61470,
+      "endMs": 66685,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-03-line-03",
+      "lines": ["H.264, H.265 hay AV1 là những ví dụ về codec video."],
+      "from": 4079,
+      "to": 4385,
+      "text": "H.264, H.265 hay AV1 là những ví dụ về codec video.",
+      "startMs": 67996.66666666667,
+      "endMs": 73076.66666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-03-line-04",
+      "lines": ["AAC là một codec âm thanh thường gặp."],
+      "from": 4462,
+      "to": 4617,
+      "text": "AAC là một codec âm thanh thường gặp.",
+      "startMs": 74380,
+      "endMs": 76950,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-03-line-05",
+      "lines": ["Codec mô tả cách dữ liệu được nén và giải mã."],
+      "from": 4691,
+      "to": 4839,
+      "text": "Codec mô tả cách dữ liệu được nén và giải mã.",
+      "startMs": 78188.33333333333,
+      "endMs": 80648.33333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-03-line-06",
+      "lines": ["Nó không phải giao thức truyền tải."],
+      "from": 4922,
+      "to": 5015,
+      "text": "Nó không phải giao thức truyền tải.",
+      "startMs": 82035,
+      "endMs": 83570,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-03-line-07",
+      "lines": [
+        "Mục tiêu của quá trình này là giữ chất lượng đủ tốt, nhưng",
+        "giảm dung lượng để đường truyền có thể mang dữ liệu liên tục."
+      ],
+      "from": 5094,
+      "to": 5428,
+      "text": "Mục tiêu của quá trình này là giữ chất lượng đủ tốt, nhưng giảm dung lượng để đường truyền có thể mang dữ liệu liên tục.",
+      "startMs": 84908.33333333333,
+      "endMs": 90453.33333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-03-line-08",
+      "lines": [
+        "Đây là một trong những bước quan trọng nhất quyết",
+        "định chất lượng hình ảnh mà người xem nhận được."
+      ],
+      "from": 5506,
+      "to": 5742,
+      "text": "Đây là một trong những bước quan trọng nhất quyết định chất lượng hình ảnh mà người xem nhận được.",
+      "startMs": 91770,
+      "endMs": 95695,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-04-line-01",
+      "lines": [
+        "Khi đã được mã hóa, stream cần rời máy của người",
+        "phát và đi đến hệ thống tiếp nhận của nền tảng."
+      ],
+      "from": 5844,
+      "to": 6129,
+      "text": "Khi đã được mã hóa, stream cần rời máy của người phát và đi đến hệ thống tiếp nhận của nền tảng.",
+      "startMs": 97403.33333333333,
+      "endMs": 102138.33333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-04-line-02",
+      "lines": [
+        "RTMP là một giao thức phổ biến trong nhiều",
+        "luồng gửi video đến máy chủ tiếp nhận."
+      ],
+      "from": 6208,
+      "to": 6458,
+      "text": "RTMP là một giao thức phổ biến trong nhiều luồng gửi video đến máy chủ tiếp nhận.",
+      "startMs": 103476.66666666667,
+      "endMs": 107621.66666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-04-line-03",
+      "lines": ["RTMPS bổ sung lớp bảo vệ bằng TLS cho kết nối."],
+      "from": 6539,
+      "to": 6749,
+      "text": "RTMPS bổ sung lớp bảo vệ bằng TLS cho kết nối.",
+      "startMs": 108998.33333333333,
+      "endMs": 112468.33333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-04-line-04",
+      "lines": [
+        "Trong các workflow chuyên nghiệp, SRT thường được sử dụng để truyền",
+        "tín hiệu qua mạng khó đoán, nhờ cơ chế xử lý mất gói và jitter."
+      ],
+      "from": 6826,
+      "to": 7307,
+      "text": "Trong các workflow chuyên nghiệp, SRT thường được sử dụng để truyền tín hiệu qua mạng khó đoán, nhờ cơ chế xử lý mất gói và jitter.",
+      "startMs": 113770,
+      "endMs": 121775,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-04-line-05",
+      "lines": [
+        "Tuy nhiên, các giao thức này không thể thay thế nhau trong mọi tình huống."
+      ],
+      "from": 7380,
+      "to": 7591,
+      "text": "Tuy nhiên, các giao thức này không thể thay thế nhau trong mọi tình huống.",
+      "startMs": 123003.33333333333,
+      "endMs": 126508.33333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-04-line-06",
+      "lines": [
+        "Mỗi nền tảng và hệ thống truyền dẫn sẽ có cách tiếp nhận riêng."
+      ],
+      "from": 7669,
+      "to": 7848,
+      "text": "Mỗi nền tảng và hệ thống truyền dẫn sẽ có cách tiếp nhận riêng.",
+      "startMs": 127828.33333333333,
+      "endMs": 130793.33333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-05-line-01",
+      "lines": ["Ở điểm tiếp nhận, ingest server nhận dữ liệu từ người phát."],
+      "from": 7950,
+      "to": 8127,
+      "text": "Ở điểm tiếp nhận, ingest server nhận dữ liệu từ người phát.",
+      "startMs": 132508.33333333334,
+      "endMs": 135443.33333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-05-line-02",
+      "lines": [
+        "Hệ thống kiểm tra quyền kết nối hoặc stream key, theo dõi trạng",
+        "thái tín hiệu và chuyển luồng vào các bước xử lý tiếp theo."
+      ],
+      "from": 8203,
+      "to": 8571,
+      "text": "Hệ thống kiểm tra quyền kết nối hoặc stream key, theo dõi trạng thái tín hiệu và chuyển luồng vào các bước xử lý tiếp theo.",
+      "startMs": 136730,
+      "endMs": 142850,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-05-line-03",
+      "lines": [
+        "Nếu bitrate đột ngột giảm, dữ liệu đến trễ hoặc kết",
+        "nối bị gián đoạn, nền tảng có thể đưa ra cảnh báo."
+      ],
+      "from": 8650,
+      "to": 8987,
+      "text": "Nếu bitrate đột ngột giảm, dữ liệu đến trễ hoặc kết nối bị gián đoạn, nền tảng có thể đưa ra cảnh báo.",
+      "startMs": 144170,
+      "endMs": 149775,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-05-line-04",
+      "lines": [
+        "Vì vậy, người vận hành không chỉ nhìn hình ảnh trên màn hình preview."
+      ],
+      "from": 9059,
+      "to": 9252,
+      "text": "Vì vậy, người vận hành không chỉ nhìn hình ảnh trên màn hình preview.",
+      "startMs": 150996.66666666666,
+      "endMs": 154191.66666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-05-line-05",
+      "lines": [
+        "Họ còn theo dõi stream health, tốc độ gửi, chất",
+        "lượng âm thanh và độ ổn định của đường truyền."
+      ],
+      "from": 9336,
+      "to": 9623,
+      "text": "Họ còn theo dõi stream health, tốc độ gửi, chất lượng âm thanh và độ ổn định của đường truyền.",
+      "startMs": 155603.33333333334,
+      "endMs": 160373.33333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-06-line-01",
+      "lines": [
+        "Để phục vụ nhiều thiết bị và nhiều điều kiện mạng, hệ thống",
+        "có thể tạo ra nhiều phiên bản của cùng một chương trình."
+      ],
+      "from": 9728,
+      "to": 10046,
+      "text": "Để phục vụ nhiều thiết bị và nhiều điều kiện mạng, hệ thống có thể tạo ra nhiều phiên bản của cùng một chương trình.",
+      "startMs": 162136.66666666666,
+      "endMs": 167431.66666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-06-line-02",
+      "lines": ["Một phiên bản chất lượng cao dành cho mạng tốt."],
+      "from": 10127,
+      "to": 10252,
+      "text": "Một phiên bản chất lượng cao dành cho mạng tốt.",
+      "startMs": 168786.66666666666,
+      "endMs": 170861.66666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-06-line-03",
+      "lines": ["Một phiên bản trung bình phù hợp với điện thoại."],
+      "from": 10339,
+      "to": 10456,
+      "text": "Một phiên bản trung bình phù hợp với điện thoại.",
+      "startMs": 172318.33333333334,
+      "endMs": 174263.33333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-06-line-04",
+      "lines": ["Và một phiên bản nhẹ hơn dành cho kết nối yếu."],
+      "from": 10534,
+      "to": 10674,
+      "text": "Và một phiên bản nhẹ hơn dành cho kết nối yếu.",
+      "startMs": 175575,
+      "endMs": 177885,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-06-line-05",
+      "lines": ["Quá trình chuyển mã này gọi là transcoding."],
+      "from": 10756,
+      "to": 10908,
+      "text": "Quá trình chuyển mã này gọi là transcoding.",
+      "startMs": 179270,
+      "endMs": 181795,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-06-line-06",
+      "lines": [
+        "Các phiên bản cùng kể một nội dung, nhưng có",
+        "bitrate, độ phân giải và chất lượng khác nhau."
+      ],
+      "from": 10983,
+      "to": 11244,
+      "text": "Các phiên bản cùng kể một nội dung, nhưng có bitrate, độ phân giải và chất lượng khác nhau.",
+      "startMs": 183058.33333333334,
+      "endMs": 187388.33333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-06-line-07",
+      "lines": [
+        "Nhờ vậy, người xem không nhất thiết phải nhận cùng một phiên bản video."
+      ],
+      "from": 11322,
+      "to": 11531,
+      "text": "Nhờ vậy, người xem không nhất thiết phải nhận cùng một phiên bản video.",
+      "startMs": 188703.33333333334,
+      "endMs": 192183.33333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-07-line-01",
+      "lines": [
+        "Đến bước phân phối, một công nghệ phổ biến",
+        "là HLS, viết tắt của HTTP Live Streaming."
+      ],
+      "from": 11634,
+      "to": 11946,
+      "text": "Đến bước phân phối, một công nghệ phổ biến là HLS, viết tắt của HTTP Live Streaming.",
+      "startMs": 193908.33333333334,
+      "endMs": 199085.08333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-07-line-02",
+      "lines": [
+        "Thay vì gửi một luồng video dài theo một cách duy nhất,",
+        "hệ thống chia nội dung thành những đoạn media ngắn."
+      ],
+      "from": 12018,
+      "to": 12324,
+      "text": "Thay vì gửi một luồng video dài theo một cách duy nhất, hệ thống chia nội dung thành những đoạn media ngắn.",
+      "startMs": 200305,
+      "endMs": 205390,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-07-line-03",
+      "lines": [
+        "Sau đó, nó tạo một playlist, thường có dạng M3U8, để",
+        "trình phát biết đoạn nào cần tải và theo thứ tự nào."
+      ],
+      "from": 12401,
+      "to": 12769,
+      "text": "Sau đó, nó tạo một playlist, thường có dạng M3U8, để trình phát biết đoạn nào cần tải và theo thứ tự nào.",
+      "startMs": 206686.66666666666,
+      "endMs": 212811.66666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-07-line-04",
+      "lines": [
+        "Người xem tải các đoạn video qua HTTP rồi",
+        "phát nối tiếp như một dòng nội dung liên tục."
+      ],
+      "from": 12849,
+      "to": 13136,
+      "text": "Người xem tải các đoạn video qua HTTP rồi phát nối tiếp như một dòng nội dung liên tục.",
+      "startMs": 214153.33333333334,
+      "endMs": 218933.33333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-07-line-05",
+      "lines": [
+        "Việc chia nhỏ này giúp hệ thống phân phối, lưu",
+        "đệm và chuyển đổi chất lượng linh hoạt hơn."
+      ],
+      "from": 13213,
+      "to": 13490,
+      "text": "Việc chia nhỏ này giúp hệ thống phân phối, lưu đệm và chuyển đổi chất lượng linh hoạt hơn.",
+      "startMs": 220220,
+      "endMs": 224820,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-08-line-01",
+      "lines": [
+        "Nếu hàng nghìn hay hàng triệu người cùng xem, máy chủ gốc không",
+        "thể tự gửi toàn bộ dữ liệu đến từng người một cách hiệu quả."
+      ],
+      "from": 13592,
+      "to": 13943,
+      "text": "Nếu hàng nghìn hay hàng triệu người cùng xem, máy chủ gốc không thể tự gửi toàn bộ dữ liệu đến từng người một cách hiệu quả.",
+      "startMs": 226535,
+      "endMs": 232375,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-08-line-02",
+      "lines": [
+        "Đây là lúc CDN, hay mạng phân phối nội dung, phát huy vai trò."
+      ],
+      "from": 14027,
+      "to": 14244,
+      "text": "Đây là lúc CDN, hay mạng phân phối nội dung, phát huy vai trò.",
+      "startMs": 233785,
+      "endMs": 237400,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-08-line-03",
+      "lines": ["CDN có nhiều điểm phân phối nằm ở những vị trí khác nhau."],
+      "from": 14326,
+      "to": 14534,
+      "text": "CDN có nhiều điểm phân phối nằm ở những vị trí khác nhau.",
+      "startMs": 238770,
+      "endMs": 242220,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-08-line-04",
+      "lines": [
+        "Nội dung được chuyển đến hoặc lưu tại các điểm",
+        "biên, rồi phục vụ người xem từ vị trí phù hợp."
+      ],
+      "from": 14614,
+      "to": 14911,
+      "text": "Nội dung được chuyển đến hoặc lưu tại các điểm biên, rồi phục vụ người xem từ vị trí phù hợp.",
+      "startMs": 243568.33333333334,
+      "endMs": 248513.33333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-08-line-05",
+      "lines": [
+        "Nhờ vậy, tải trên máy chủ gốc giảm xuống và thời gian chờ có thể ngắn hơn."
+      ],
+      "from": 14995,
+      "to": 15256,
+      "text": "Nhờ vậy, tải trên máy chủ gốc giảm xuống và thời gian chờ có thể ngắn hơn.",
+      "startMs": 249920,
+      "endMs": 254255,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-09-line-01",
+      "lines": ["Vậy ai quyết định người xem nhận bản chất lượng nào?"],
+      "from": 15355,
+      "to": 15492,
+      "text": "Vậy ai quyết định người xem nhận bản chất lượng nào?",
+      "startMs": 255925,
+      "endMs": 258195,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-09-line-02",
+      "lines": [
+        "Trong adaptive bitrate streaming, trình phát liên tục quan",
+        "sát tốc độ tải, lượng dữ liệu trong buffer và tình trạng phát."
+      ],
+      "from": 15573,
+      "to": 15946,
+      "text": "Trong adaptive bitrate streaming, trình phát liên tục quan sát tốc độ tải, lượng dữ liệu trong buffer và tình trạng phát.",
+      "startMs": 259561.66666666666,
+      "endMs": 265761.6666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-09-line-03",
+      "lines": ["Khi mạng đủ nhanh, nó có thể chọn bản bitrate cao hơn."],
+      "from": 16025,
+      "to": 16204,
+      "text": "Khi mạng đủ nhanh, nó có thể chọn bản bitrate cao hơn.",
+      "startMs": 267091.6666666667,
+      "endMs": 270066.6666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-09-line-04",
+      "lines": [
+        "Khi mạng chậm hoặc buffer sắp cạn, nó chuyển xuống bản nhẹ hơn."
+      ],
+      "from": 16280,
+      "to": 16501,
+      "text": "Khi mạng chậm hoặc buffer sắp cạn, nó chuyển xuống bản nhẹ hơn.",
+      "startMs": 271336.6666666667,
+      "endMs": 275006.6666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-09-line-05",
+      "lines": ["Đây là Adaptive Bitrate Streaming, thường gọi tắt là A B R."],
+      "from": 16580,
+      "to": 16793,
+      "text": "Đây là Adaptive Bitrate Streaming, thường gọi tắt là A B R.",
+      "startMs": 276348.3333333333,
+      "endMs": 279878.3333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-09-line-06",
+      "lines": [
+        "Người xem có thể thấy chất lượng thay đổi, nhưng mục",
+        "tiêu chính là tránh đứng hình và giữ dòng phát ổn định."
+      ],
+      "from": 16872,
+      "to": 17172,
+      "text": "Người xem có thể thấy chất lượng thay đổi, nhưng mục tiêu chính là tránh đứng hình và giữ dòng phát ổn định.",
+      "startMs": 281203.3333333333,
+      "endMs": 286198.3333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-10-line-01",
+      "lines": ["Cuối hành trình là player trên điện thoại, máy tính hoặc TV."],
+      "from": 17276,
+      "to": 17470,
+      "text": "Cuối hành trình là player trên điện thoại, máy tính hoặc TV.",
+      "startMs": 287946.6666666667,
+      "endMs": 291161.6666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-10-line-02",
+      "lines": [
+        "Player đọc playlist, tải các đoạn video, giải mã hình",
+        "ảnh và âm thanh, đồng bộ chúng rồi đưa lên màn hình."
+      ],
+      "from": 17550,
+      "to": 17866,
+      "text": "Player đọc playlist, tải các đoạn video, giải mã hình ảnh và âm thanh, đồng bộ chúng rồi đưa lên màn hình.",
+      "startMs": 292503.3333333333,
+      "endMs": 297758.3333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-10-line-03",
+      "lines": [
+        "Buffer giữ trước một lượng dữ liệu để bù cho những dao động của mạng."
+      ],
+      "from": 17946,
+      "to": 18135,
+      "text": "Buffer giữ trước một lượng dữ liệu để bù cho những dao động của mạng.",
+      "startMs": 299103.3333333333,
+      "endMs": 302248.3333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-10-line-04",
+      "lines": [
+        "Buffer lớn thường giúp phát ổn định hơn, nhưng có thể làm tăng độ trễ."
+      ],
+      "from": 18215,
+      "to": 18428,
+      "text": "Buffer lớn thường giúp phát ổn định hơn, nhưng có thể làm tăng độ trễ.",
+      "startMs": 303593.3333333333,
+      "endMs": 307128.3333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-10-line-05",
+      "lines": [
+        "Bởi vậy, livestream luôn phải cân bằng giữa chất lượng",
+        "hình ảnh, độ mượt và cảm giác gần thời gian thực."
+      ],
+      "from": 18504,
+      "to": 18818,
+      "text": "Bởi vậy, livestream luôn phải cân bằng giữa chất lượng hình ảnh, độ mượt và cảm giác gần thời gian thực.",
+      "startMs": 308405,
+      "endMs": 313625,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-11-line-01",
+      "lines": [
+        "Độ trễ còn phụ thuộc vào encoder, cách truyền, kích thước",
+        "đoạn, quá trình xử lý trên server và buffer của player."
+      ],
+      "from": 18932,
+      "to": 19300,
+      "text": "Độ trễ còn phụ thuộc vào encoder, cách truyền, kích thước đoạn, quá trình xử lý trên server và buffer của player.",
+      "startMs": 315535,
+      "endMs": 321660,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-11-line-02",
+      "lines": [
+        "Với nội dung phát cho đông người, HLS và CDN giúp mở rộng quy mô."
+      ],
+      "from": 19381,
+      "to": 19657,
+      "text": "Với nội dung phát cho đông người, HLS và CDN giúp mở rộng quy mô.",
+      "startMs": 323025,
+      "endMs": 327605,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-11-line-03",
+      "lines": [
+        "Với những ứng dụng cần tương tác hai chiều gần như tức",
+        "thì, các công nghệ như WebRTC thường được cân nhắc."
+      ],
+      "from": 19738,
+      "to": 20057,
+      "text": "Với những ứng dụng cần tương tác hai chiều gần như tức thì, các công nghệ như WebRTC thường được cân nhắc.",
+      "startMs": 328975,
+      "endMs": 334270,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-11-line-04",
+      "lines": ["Không có một giao thức duy nhất phù hợp cho mọi mục đích."],
+      "from": 20131,
+      "to": 20285,
+      "text": "Không có một giao thức duy nhất phù hợp cho mọi mục đích.",
+      "startMs": 335520,
+      "endMs": 338080,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-11-line-05",
+      "lines": [
+        "Kiến trúc được lựa chọn theo yêu cầu về chất",
+        "lượng, độ trễ, khả năng mở rộng và thiết bị."
+      ],
+      "from": 20371,
+      "to": 20646,
+      "text": "Kiến trúc được lựa chọn theo yêu cầu về chất lượng, độ trễ, khả năng mở rộng và thiết bị.",
+      "startMs": 339530,
+      "endMs": 344085,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-12-line-01",
+      "lines": [
+        "Vì vậy, nút Live không đơn giản là gửi hình ảnh lên Internet."
+      ],
+      "from": 20748,
+      "to": 20933,
+      "text": "Vì vậy, nút Live không đơn giản là gửi hình ảnh lên Internet.",
+      "startMs": 345808.3333333333,
+      "endMs": 348878.3333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-12-line-02",
+      "lines": [
+        "Nó khởi động một chuỗi công nghệ: camera và microphone thu tín hiệu,",
+        "encoder nén dữ liệu, giao thức đưa stream đến hệ thống tiếp nhận,"
+      ],
+      "from": 21014,
+      "to": 21437,
+      "text": "Nó khởi động một chuỗi công nghệ: camera và microphone thu tín hiệu, encoder nén dữ liệu, giao thức đưa stream đến hệ thống tiếp nhận,",
+      "startMs": 350238.3333333333,
+      "endMs": 357268.3333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-12-line-03",
+      "lines": [
+        "server xử lý, HLS đóng gói, CDN phân phối, và",
+        "player tái tạo nội dung trên thiết bị người xem."
+      ],
+      "from": 21515,
+      "to": 21873,
+      "text": "server xử lý, HLS đóng gói, CDN phân phối, và player tái tạo nội dung trên thiết bị người xem.",
+      "startMs": 358586.6666666667,
+      "endMs": 364546.6666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-12-line-04",
+      "lines": [
+        "Khi hiểu từng mắt xích, chúng ta sẽ hiểu vì sao một buổi livestream",
+        "có thể mượt mà, rõ nét và đến được với hàng nghìn người cùng lúc."
+      ],
+      "from": 21955,
+      "to": 22353,
+      "text": "Khi hiểu từng mắt xích, chúng ta sẽ hiểu vì sao một buổi livestream có thể mượt mà, rõ nét và đến được với hàng nghìn người cùng lúc.",
+      "startMs": 365931.6666666667,
+      "endMs": 372536.6666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "id": "scene-12-line-05",
+      "lines": ["Đó chính là thế giới phía sau nút Live."],
+      "from": 22430,
+      "to": 22559,
+      "text": "Đó chính là thế giới phía sau nút Live.",
+      "startMs": 373840,
+      "endMs": 375970,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "creditsFrom": 22645,
+  "duration": 24145,
+  "shots": [
+    {
+      "id": "01.1.1",
+      "chapter": 0,
+      "cue": "scene-01-line-01",
+      "from": 0,
+      "to": 172,
+      "subject": "button",
+      "action": "press",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Một cú nhấn nút Live.",
+      "transition": "focus-handoff",
+      "cameraFrom": 0,
+      "cameraTo": 172,
+      "cameraMove": "dolly",
+      "cameraId": "01.1.1"
+    },
+    {
+      "id": "01.2.1",
+      "chapter": 0,
+      "cue": "scene-01-line-02",
+      "from": 172,
+      "to": 379,
+      "subject": "viewer",
+      "action": "receive",
+      "move": "track",
+      "angle": 1,
+      "narration": "Chỉ trong vài giây, người ở một thành phố khác có thể nhìn thấy hình ảnh, nghe giọng nói và gửi phản hồi đến bạn.",
+      "transition": "focus-handoff",
+      "cameraFrom": 172,
+      "cameraTo": 379,
+      "cameraMove": "track",
+      "cameraId": "01.2.1"
+    },
+    {
+      "id": "01.2.2",
+      "chapter": 0,
+      "cue": "scene-01-line-02",
+      "from": 379,
+      "to": 585,
+      "subject": "studio",
+      "action": "reply",
+      "move": "arc",
+      "angle": -1,
+      "narration": "Chỉ trong vài giây, người ở một thành phố khác có thể nhìn thấy hình ảnh, nghe giọng nói và gửi phản hồi đến bạn.",
+      "transition": "match-action",
+      "cameraFrom": 379,
+      "cameraTo": 585,
+      "cameraMove": "arc",
+      "cameraId": "01.2.2"
+    },
+    {
+      "id": "01.3.1",
+      "chapter": 0,
+      "cue": "scene-01-line-03",
+      "from": 585,
+      "to": 847,
+      "subject": "campus",
+      "action": "reveal",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Nhưng phía sau nút bấm đơn giản ấy là cả một hệ thống công nghệ.",
+      "transition": "focus-handoff",
+      "cameraFrom": 585,
+      "cameraTo": 847,
+      "cameraMove": "arc",
+      "cameraId": "01.3.1"
+    },
+    {
+      "id": "01.4.1",
+      "chapter": 0,
+      "cue": "scene-01-line-04",
+      "from": 847,
+      "to": 1083,
+      "subject": "studio",
+      "action": "capture",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Từ thu nhận tín hiệu, mã hóa, truyền lên máy chủ, phân phối qua mạng… cho đến khi hình ảnh xuất hiện trên màn hình của người xem.",
+      "transition": "focus-handoff",
+      "cameraFrom": 847,
+      "cameraTo": 1083,
+      "cameraMove": "crane",
+      "cameraId": "01.4.1"
+    },
+    {
+      "id": "01.4.2",
+      "chapter": 0,
+      "cue": "scene-01-line-04",
+      "from": 1083,
+      "to": 1319,
+      "subject": "campus",
+      "action": "route",
+      "move": "dolly",
+      "angle": -1,
+      "narration": "Từ thu nhận tín hiệu, mã hóa, truyền lên máy chủ, phân phối qua mạng… cho đến khi hình ảnh xuất hiện trên màn hình của người xem.",
+      "transition": "match-action",
+      "cameraFrom": 1083,
+      "cameraTo": 1319,
+      "cameraMove": "dolly",
+      "cameraId": "01.4.2"
+    },
+    {
+      "id": "01.5.1",
+      "chapter": 0,
+      "cue": "scene-01-line-05",
+      "from": 1319,
+      "to": 1504,
+      "subject": "camera",
+      "action": "follow",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Hãy cùng lần theo hành trình đó.",
+      "transition": "focus-handoff",
+      "cameraFrom": 1319,
+      "cameraTo": 1504,
+      "cameraMove": "dolly",
+      "cameraId": "01.5.1"
+    },
+    {
+      "id": "02.1.1",
+      "chapter": 1,
+      "cue": "scene-02-line-01",
+      "from": 1504,
+      "to": 1766,
+      "subject": "lens",
+      "action": "capture",
+      "move": "track",
+      "angle": 1,
+      "narration": "Ở đầu nguồn, camera biến ánh sáng thành các khung hình số.",
+      "transition": "focus-handoff",
+      "cameraFrom": 1504,
+      "cameraTo": 1766,
+      "cameraMove": "track",
+      "cameraId": "02.1.1"
+    },
+    {
+      "id": "02.2.1",
+      "chapter": 1,
+      "cue": "scene-02-line-02",
+      "from": 1766,
+      "to": 1988,
+      "subject": "microphone",
+      "action": "sample",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Microphone biến dao động của không khí thành tín hiệu âm thanh, sau đó bộ chuyển đổi số hóa tín hiệu đó thành dữ liệu.",
+      "transition": "focus-handoff",
+      "cameraFrom": 1766,
+      "cameraTo": 1988,
+      "cameraMove": "arc",
+      "cameraId": "02.2.1"
+    },
+    {
+      "id": "02.2.2",
+      "chapter": 1,
+      "cue": "scene-02-line-02",
+      "from": 1988,
+      "to": 2210,
+      "subject": "adc",
+      "action": "convert",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Microphone biến dao động của không khí thành tín hiệu âm thanh, sau đó bộ chuyển đổi số hóa tín hiệu đó thành dữ liệu.",
+      "transition": "match-action",
+      "cameraFrom": 1988,
+      "cameraTo": 2210,
+      "cameraMove": "crane",
+      "cameraId": "02.2.2"
+    },
+    {
+      "id": "02.3.1",
+      "chapter": 1,
+      "cue": "scene-02-line-03",
+      "from": 2210,
+      "to": 2481,
+      "subject": "frames",
+      "action": "sample",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Mỗi giây, video tạo ra hàng chục hoặc hàng trăm khung hình.",
+      "transition": "focus-handoff",
+      "cameraFrom": 2210,
+      "cameraTo": 2481,
+      "cameraMove": "crane",
+      "cameraId": "02.3.1"
+    },
+    {
+      "id": "02.4.1",
+      "chapter": 1,
+      "cue": "scene-02-line-04",
+      "from": 2481,
+      "to": 2770,
+      "subject": "adc",
+      "action": "convert",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Âm thanh cũng được lấy mẫu liên tục để có thể lưu trữ và xử lý.",
+      "transition": "focus-handoff",
+      "cameraFrom": 2481,
+      "cameraTo": 2770,
+      "cameraMove": "dolly",
+      "cameraId": "02.4.1"
+    },
+    {
+      "id": "02.5.1",
+      "chapter": 1,
+      "cue": "scene-02-line-05",
+      "from": 2770,
+      "to": 2973,
+      "subject": "raw",
+      "action": "accumulate",
+      "move": "track",
+      "angle": 1,
+      "narration": "Lúc này, dữ liệu có thể rất lớn.",
+      "transition": "focus-handoff",
+      "cameraFrom": 2770,
+      "cameraTo": 3180,
+      "cameraMove": "track",
+      "cameraId": "02.5.1"
+    },
+    {
+      "id": "02.6.1",
+      "chapter": 1,
+      "cue": "scene-02-line-06",
+      "from": 2973,
+      "to": 3180,
+      "subject": "raw",
+      "action": "limit",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Nếu gửi nguyên bản qua Internet, băng thông và độ ổn định của đường truyền sẽ nhanh chóng trở thành vấn đề.",
+      "transition": "focus-handoff",
+      "cameraFrom": 2770,
+      "cameraTo": 3180,
+      "cameraMove": "track",
+      "cameraId": "02.5.1"
+    },
+    {
+      "id": "02.6.2",
+      "chapter": 1,
+      "cue": "scene-02-line-06",
+      "from": 3180,
+      "to": 3387,
+      "subject": "uplink",
+      "action": "queue",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Nếu gửi nguyên bản qua Internet, băng thông và độ ổn định của đường truyền sẽ nhanh chóng trở thành vấn đề.",
+      "transition": "match-action",
+      "cameraFrom": 3180,
+      "cameraTo": 3387,
+      "cameraMove": "crane",
+      "cameraId": "02.6.2"
+    },
+    {
+      "id": "03.1.1",
+      "chapter": 2,
+      "cue": "scene-03-line-01",
+      "from": 3387,
+      "to": 3672,
+      "subject": "encoder",
+      "action": "process",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Để dữ liệu có thể truyền đi hiệu quả, hệ thống cần một encoder.",
+      "transition": "focus-handoff",
+      "cameraFrom": 3387,
+      "cameraTo": 3869,
+      "cameraMove": "arc",
+      "cameraId": "03.1.1"
+    },
+    {
+      "id": "03.2.1",
+      "chapter": 2,
+      "cue": "scene-03-line-02",
+      "from": 3672,
+      "to": 3869,
+      "subject": "encoder",
+      "action": "compress",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Encoder xử lý hình ảnh và âm thanh, nén dữ liệu, kiểm soát độ phân giải, frame rate và bitrate.",
+      "transition": "focus-handoff",
+      "cameraFrom": 3387,
+      "cameraTo": 3869,
+      "cameraMove": "arc",
+      "cameraId": "03.1.1"
+    },
+    {
+      "id": "03.2.2",
+      "chapter": 2,
+      "cue": "scene-03-line-02",
+      "from": 3869,
+      "to": 4066,
+      "subject": "console",
+      "action": "inspect",
+      "move": "dolly",
+      "angle": -1,
+      "narration": "Encoder xử lý hình ảnh và âm thanh, nén dữ liệu, kiểm soát độ phân giải, frame rate và bitrate.",
+      "transition": "match-action",
+      "cameraFrom": 3869,
+      "cameraTo": 4066,
+      "cameraMove": "dolly",
+      "cameraId": "03.2.2"
+    },
+    {
+      "id": "03.3.1",
+      "chapter": 2,
+      "cue": "scene-03-line-03",
+      "from": 4066,
+      "to": 4446,
+      "subject": "codecs",
+      "action": "compare",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "H.264, H.265 hay AV1 là những ví dụ về codec video.",
+      "transition": "focus-handoff",
+      "cameraFrom": 4066,
+      "cameraTo": 4446,
+      "cameraMove": "dolly",
+      "cameraId": "03.3.1"
+    },
+    {
+      "id": "03.4.1",
+      "chapter": 2,
+      "cue": "scene-03-line-04",
+      "from": 4446,
+      "to": 4676,
+      "subject": "audio",
+      "action": "encode",
+      "move": "track",
+      "angle": 1,
+      "narration": "AAC là một codec âm thanh thường gặp.",
+      "transition": "focus-handoff",
+      "cameraFrom": 4446,
+      "cameraTo": 4676,
+      "cameraMove": "track",
+      "cameraId": "03.4.1"
+    },
+    {
+      "id": "03.5.1",
+      "chapter": 2,
+      "cue": "scene-03-line-05",
+      "from": 4676,
+      "to": 4902,
+      "subject": "encoder",
+      "action": "compress",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Codec mô tả cách dữ liệu được nén và giải mã.",
+      "transition": "focus-handoff",
+      "cameraFrom": 4676,
+      "cameraTo": 4902,
+      "cameraMove": "arc",
+      "cameraId": "03.5.1"
+    },
+    {
+      "id": "03.6.1",
+      "chapter": 2,
+      "cue": "scene-03-line-06",
+      "from": 4902,
+      "to": 5078,
+      "subject": "uplink",
+      "action": "connect",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Nó không phải giao thức truyền tải.",
+      "transition": "focus-handoff",
+      "cameraFrom": 4902,
+      "cameraTo": 5078,
+      "cameraMove": "crane",
+      "cameraId": "03.6.1"
+    },
+    {
+      "id": "03.7.1",
+      "chapter": 2,
+      "cue": "scene-03-line-07",
+      "from": 5078,
+      "to": 5284,
+      "subject": "raw",
+      "action": "compress",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Mục tiêu của quá trình này là giữ chất lượng đủ tốt, nhưng giảm dung lượng để đường truyền có thể mang dữ liệu liên tục.",
+      "transition": "focus-handoff",
+      "cameraFrom": 5078,
+      "cameraTo": 5284,
+      "cameraMove": "dolly",
+      "cameraId": "03.7.1"
+    },
+    {
+      "id": "03.7.2",
+      "chapter": 2,
+      "cue": "scene-03-line-07",
+      "from": 5284,
+      "to": 5490,
+      "subject": "encoder",
+      "action": "output",
+      "move": "track",
+      "angle": -1,
+      "narration": "Mục tiêu của quá trình này là giữ chất lượng đủ tốt, nhưng giảm dung lượng để đường truyền có thể mang dữ liệu liên tục.",
+      "transition": "match-action",
+      "cameraFrom": 5284,
+      "cameraTo": 5490,
+      "cameraMove": "track",
+      "cameraId": "03.7.2"
+    },
+    {
+      "id": "03.8.1",
+      "chapter": 2,
+      "cue": "scene-03-line-08",
+      "from": 5490,
+      "to": 5831,
+      "subject": "preview",
+      "action": "compare",
+      "move": "track",
+      "angle": 1,
+      "narration": "Đây là một trong những bước quan trọng nhất quyết định chất lượng hình ảnh mà người xem nhận được.",
+      "transition": "focus-handoff",
+      "cameraFrom": 5490,
+      "cameraTo": 5831,
+      "cameraMove": "track",
+      "cameraId": "03.8.1"
+    },
+    {
+      "id": "04.1.1",
+      "chapter": 3,
+      "cue": "scene-04-line-01",
+      "from": 5831,
+      "to": 6012,
+      "subject": "uplink",
+      "action": "send",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Khi đã được mã hóa, stream cần rời máy của người phát và đi đến hệ thống tiếp nhận của nền tảng.",
+      "transition": "focus-handoff",
+      "cameraFrom": 5831,
+      "cameraTo": 6012,
+      "cameraMove": "crane",
+      "cameraId": "04.1.1"
+    },
+    {
+      "id": "04.1.2",
+      "chapter": 3,
+      "cue": "scene-04-line-01",
+      "from": 6012,
+      "to": 6193,
+      "subject": "receiver",
+      "action": "receive",
+      "move": "dolly",
+      "angle": -1,
+      "narration": "Khi đã được mã hóa, stream cần rời máy của người phát và đi đến hệ thống tiếp nhận của nền tảng.",
+      "transition": "match-action",
+      "cameraFrom": 6012,
+      "cameraTo": 6193,
+      "cameraMove": "dolly",
+      "cameraId": "04.1.2"
+    },
+    {
+      "id": "04.2.1",
+      "chapter": 3,
+      "cue": "scene-04-line-02",
+      "from": 6193,
+      "to": 6524,
+      "subject": "rtmp",
+      "action": "send",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "RTMP là một giao thức phổ biến trong nhiều luồng gửi video đến máy chủ tiếp nhận.",
+      "transition": "focus-handoff",
+      "cameraFrom": 6193,
+      "cameraTo": 6524,
+      "cameraMove": "dolly",
+      "cameraId": "04.2.1"
+    },
+    {
+      "id": "04.3.1",
+      "chapter": 3,
+      "cue": "scene-04-line-03",
+      "from": 6524,
+      "to": 6813,
+      "subject": "tls",
+      "action": "secure",
+      "move": "track",
+      "angle": 1,
+      "narration": "RTMPS bổ sung lớp bảo vệ bằng TLS cho kết nối.",
+      "transition": "focus-handoff",
+      "cameraFrom": 6524,
+      "cameraTo": 6813,
+      "cameraMove": "track",
+      "cameraId": "04.3.1"
+    },
+    {
+      "id": "04.4.1",
+      "chapter": 3,
+      "cue": "scene-04-line-04",
+      "from": 6813,
+      "to": 7090,
+      "subject": "srt",
+      "action": "loss",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Trong các workflow chuyên nghiệp, SRT thường được sử dụng để truyền tín hiệu qua mạng khó đoán, nhờ cơ chế xử lý mất gói và jitter.",
+      "transition": "focus-handoff",
+      "cameraFrom": 6813,
+      "cameraTo": 7090,
+      "cameraMove": "arc",
+      "cameraId": "04.4.1"
+    },
+    {
+      "id": "04.4.2",
+      "chapter": 3,
+      "cue": "scene-04-line-04",
+      "from": 7090,
+      "to": 7367,
+      "subject": "retry",
+      "action": "recover",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Trong các workflow chuyên nghiệp, SRT thường được sử dụng để truyền tín hiệu qua mạng khó đoán, nhờ cơ chế xử lý mất gói và jitter.",
+      "transition": "match-action",
+      "cameraFrom": 7090,
+      "cameraTo": 7367,
+      "cameraMove": "crane",
+      "cameraId": "04.4.2"
+    },
+    {
+      "id": "04.5.1",
+      "chapter": 3,
+      "cue": "scene-04-line-05",
+      "from": 7367,
+      "to": 7652,
+      "subject": "protocols",
+      "action": "compare",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Tuy nhiên, các giao thức này không thể thay thế nhau trong mọi tình huống.",
+      "transition": "focus-handoff",
+      "cameraFrom": 7367,
+      "cameraTo": 7652,
+      "cameraMove": "crane",
+      "cameraId": "04.5.1"
+    },
+    {
+      "id": "04.6.1",
+      "chapter": 3,
+      "cue": "scene-04-line-06",
+      "from": 7652,
+      "to": 7934,
+      "subject": "receiver",
+      "action": "receive",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Mỗi nền tảng và hệ thống truyền dẫn sẽ có cách tiếp nhận riêng.",
+      "transition": "focus-handoff",
+      "cameraFrom": 7652,
+      "cameraTo": 7934,
+      "cameraMove": "dolly",
+      "cameraId": "04.6.1"
+    },
+    {
+      "id": "05.1.1",
+      "chapter": 4,
+      "cue": "scene-05-line-01",
+      "from": 7934,
+      "to": 8187,
+      "subject": "ingest",
+      "action": "receive",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Ở điểm tiếp nhận, ingest server nhận dữ liệu từ người phát.",
+      "transition": "focus-handoff",
+      "cameraFrom": 7934,
+      "cameraTo": 8187,
+      "cameraMove": "dolly",
+      "cameraId": "05.1.1"
+    },
+    {
+      "id": "05.2.1",
+      "chapter": 4,
+      "cue": "scene-05-line-02",
+      "from": 8187,
+      "to": 8411,
+      "subject": "key",
+      "action": "authenticate",
+      "move": "track",
+      "angle": 1,
+      "narration": "Hệ thống kiểm tra quyền kết nối hoặc stream key, theo dõi trạng thái tín hiệu và chuyển luồng vào các bước xử lý tiếp theo.",
+      "transition": "focus-handoff",
+      "cameraFrom": 8187,
+      "cameraTo": 8411,
+      "cameraMove": "track",
+      "cameraId": "05.2.1"
+    },
+    {
+      "id": "05.2.2",
+      "chapter": 4,
+      "cue": "scene-05-line-02",
+      "from": 8411,
+      "to": 8634,
+      "subject": "console",
+      "action": "inspect",
+      "move": "arc",
+      "angle": -1,
+      "narration": "Hệ thống kiểm tra quyền kết nối hoặc stream key, theo dõi trạng thái tín hiệu và chuyển luồng vào các bước xử lý tiếp theo.",
+      "transition": "match-action",
+      "cameraFrom": 8411,
+      "cameraTo": 8634,
+      "cameraMove": "arc",
+      "cameraId": "05.2.2"
+    },
+    {
+      "id": "05.3.1",
+      "chapter": 4,
+      "cue": "scene-05-line-03",
+      "from": 8634,
+      "to": 8840,
+      "subject": "health",
+      "action": "warn",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Nếu bitrate đột ngột giảm, dữ liệu đến trễ hoặc kết nối bị gián đoạn, nền tảng có thể đưa ra cảnh báo.",
+      "transition": "focus-handoff",
+      "cameraFrom": 8634,
+      "cameraTo": 8840,
+      "cameraMove": "arc",
+      "cameraId": "05.3.1"
+    },
+    {
+      "id": "05.3.2",
+      "chapter": 4,
+      "cue": "scene-05-line-03",
+      "from": 8840,
+      "to": 9046,
+      "subject": "ingest",
+      "action": "recover",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Nếu bitrate đột ngột giảm, dữ liệu đến trễ hoặc kết nối bị gián đoạn, nền tảng có thể đưa ra cảnh báo.",
+      "transition": "match-action",
+      "cameraFrom": 8840,
+      "cameraTo": 9046,
+      "cameraMove": "crane",
+      "cameraId": "05.3.2"
+    },
+    {
+      "id": "05.4.1",
+      "chapter": 4,
+      "cue": "scene-05-line-04",
+      "from": 9046,
+      "to": 9317,
+      "subject": "operator",
+      "action": "inspect",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Vì vậy, người vận hành không chỉ nhìn hình ảnh trên màn hình preview.",
+      "transition": "focus-handoff",
+      "cameraFrom": 9046,
+      "cameraTo": 9317,
+      "cameraMove": "crane",
+      "cameraId": "05.4.1"
+    },
+    {
+      "id": "05.5.1",
+      "chapter": 4,
+      "cue": "scene-05-line-05",
+      "from": 9317,
+      "to": 9515,
+      "subject": "console",
+      "action": "inspect",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Họ còn theo dõi stream health, tốc độ gửi, chất lượng âm thanh và độ ổn định của đường truyền.",
+      "transition": "focus-handoff",
+      "cameraFrom": 9317,
+      "cameraTo": 9515,
+      "cameraMove": "dolly",
+      "cameraId": "05.5.1"
+    },
+    {
+      "id": "05.5.2",
+      "chapter": 4,
+      "cue": "scene-05-line-05",
+      "from": 9515,
+      "to": 9712,
+      "subject": "health",
+      "action": "monitor",
+      "move": "track",
+      "angle": -1,
+      "narration": "Họ còn theo dõi stream health, tốc độ gửi, chất lượng âm thanh và độ ổn định của đường truyền.",
+      "transition": "match-action",
+      "cameraFrom": 9515,
+      "cameraTo": 9712,
+      "cameraMove": "track",
+      "cameraId": "05.5.2"
+    },
+    {
+      "id": "06.1.1",
+      "chapter": 5,
+      "cue": "scene-06-line-01",
+      "from": 9712,
+      "to": 9912,
+      "subject": "renditions",
+      "action": "split",
+      "move": "track",
+      "angle": 1,
+      "narration": "Để phục vụ nhiều thiết bị và nhiều điều kiện mạng, hệ thống có thể tạo ra nhiều phiên bản của cùng một chương trình.",
+      "transition": "focus-handoff",
+      "cameraFrom": 9712,
+      "cameraTo": 9912,
+      "cameraMove": "track",
+      "cameraId": "06.1.1"
+    },
+    {
+      "id": "06.1.2",
+      "chapter": 5,
+      "cue": "scene-06-line-01",
+      "from": 9912,
+      "to": 10111,
+      "subject": "source",
+      "action": "compare",
+      "move": "arc",
+      "angle": -1,
+      "narration": "Để phục vụ nhiều thiết bị và nhiều điều kiện mạng, hệ thống có thể tạo ra nhiều phiên bản của cùng một chương trình.",
+      "transition": "match-action",
+      "cameraFrom": 9912,
+      "cameraTo": 10111,
+      "cameraMove": "arc",
+      "cameraId": "06.1.2"
+    },
+    {
+      "id": "06.2.1",
+      "chapter": 5,
+      "cue": "scene-06-line-02",
+      "from": 10111,
+      "to": 10319,
+      "subject": "high",
+      "action": "process",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Một phiên bản chất lượng cao dành cho mạng tốt.",
+      "transition": "focus-handoff",
+      "cameraFrom": 10111,
+      "cameraTo": 10319,
+      "cameraMove": "arc",
+      "cameraId": "06.2.1"
+    },
+    {
+      "id": "06.3.1",
+      "chapter": 5,
+      "cue": "scene-06-line-03",
+      "from": 10319,
+      "to": 10518,
+      "subject": "medium",
+      "action": "process",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Một phiên bản trung bình phù hợp với điện thoại.",
+      "transition": "focus-handoff",
+      "cameraFrom": 10319,
+      "cameraTo": 10518,
+      "cameraMove": "crane",
+      "cameraId": "06.3.1"
+    },
+    {
+      "id": "06.4.1",
+      "chapter": 5,
+      "cue": "scene-06-line-04",
+      "from": 10518,
+      "to": 10740,
+      "subject": "low",
+      "action": "process",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Và một phiên bản nhẹ hơn dành cho kết nối yếu.",
+      "transition": "focus-handoff",
+      "cameraFrom": 10518,
+      "cameraTo": 10740,
+      "cameraMove": "dolly",
+      "cameraId": "06.4.1"
+    },
+    {
+      "id": "06.5.1",
+      "chapter": 5,
+      "cue": "scene-06-line-05",
+      "from": 10740,
+      "to": 10970,
+      "subject": "source",
+      "action": "split",
+      "move": "track",
+      "angle": 1,
+      "narration": "Quá trình chuyển mã này gọi là transcoding.",
+      "transition": "focus-handoff",
+      "cameraFrom": 10740,
+      "cameraTo": 10970,
+      "cameraMove": "track",
+      "cameraId": "06.5.1"
+    },
+    {
+      "id": "06.6.1",
+      "chapter": 5,
+      "cue": "scene-06-line-06",
+      "from": 10970,
+      "to": 11309,
+      "subject": "renditions",
+      "action": "compare",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Các phiên bản cùng kể một nội dung, nhưng có bitrate, độ phân giải và chất lượng khác nhau.",
+      "transition": "focus-handoff",
+      "cameraFrom": 10970,
+      "cameraTo": 11309,
+      "cameraMove": "arc",
+      "cameraId": "06.6.1"
+    },
+    {
+      "id": "06.7.1",
+      "chapter": 5,
+      "cue": "scene-06-line-07",
+      "from": 11309,
+      "to": 11618,
+      "subject": "devices",
+      "action": "receive",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Nhờ vậy, người xem không nhất thiết phải nhận cùng một phiên bản video.",
+      "transition": "focus-handoff",
+      "cameraFrom": 11309,
+      "cameraTo": 11618,
+      "cameraMove": "crane",
+      "cameraId": "06.7.1"
+    },
+    {
+      "id": "07.1.1",
+      "chapter": 6,
+      "cue": "scene-07-line-01",
+      "from": 11618,
+      "to": 12003,
+      "subject": "packager",
+      "action": "process",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Đến bước phân phối, một công nghệ phổ biến là HLS, viết tắt của HTTP Live Streaming.",
+      "transition": "focus-handoff",
+      "cameraFrom": 11618,
+      "cameraTo": 12003,
+      "cameraMove": "arc",
+      "cameraId": "07.1.1"
+    },
+    {
+      "id": "07.2.1",
+      "chapter": 6,
+      "cue": "scene-07-line-02",
+      "from": 12003,
+      "to": 12196,
+      "subject": "segments",
+      "action": "segment",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Thay vì gửi một luồng video dài theo một cách duy nhất, hệ thống chia nội dung thành những đoạn media ngắn.",
+      "transition": "focus-handoff",
+      "cameraFrom": 12003,
+      "cameraTo": 12196,
+      "cameraMove": "crane",
+      "cameraId": "07.2.1"
+    },
+    {
+      "id": "07.2.2",
+      "chapter": 6,
+      "cue": "scene-07-line-02",
+      "from": 12196,
+      "to": 12388,
+      "subject": "packager",
+      "action": "continue",
+      "move": "dolly",
+      "angle": -1,
+      "narration": "Thay vì gửi một luồng video dài theo một cách duy nhất, hệ thống chia nội dung thành những đoạn media ngắn.",
+      "transition": "match-action",
+      "cameraFrom": 12196,
+      "cameraTo": 12388,
+      "cameraMove": "dolly",
+      "cameraId": "07.2.2"
+    },
+    {
+      "id": "07.3.1",
+      "chapter": 6,
+      "cue": "scene-07-line-03",
+      "from": 12388,
+      "to": 12611,
+      "subject": "playlist",
+      "action": "order",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Sau đó, nó tạo một playlist, thường có dạng M3U8, để trình phát biết đoạn nào cần tải và theo thứ tự nào.",
+      "transition": "focus-handoff",
+      "cameraFrom": 12388,
+      "cameraTo": 12611,
+      "cameraMove": "dolly",
+      "cameraId": "07.3.1"
+    },
+    {
+      "id": "07.3.2",
+      "chapter": 6,
+      "cue": "scene-07-line-03",
+      "from": 12611,
+      "to": 12833,
+      "subject": "segments",
+      "action": "fetch",
+      "move": "track",
+      "angle": -1,
+      "narration": "Sau đó, nó tạo một playlist, thường có dạng M3U8, để trình phát biết đoạn nào cần tải và theo thứ tự nào.",
+      "transition": "match-action",
+      "cameraFrom": 12611,
+      "cameraTo": 12833,
+      "cameraMove": "track",
+      "cameraId": "07.3.2"
+    },
+    {
+      "id": "07.4.1",
+      "chapter": 6,
+      "cue": "scene-07-line-04",
+      "from": 12833,
+      "to": 13017,
+      "subject": "segments",
+      "action": "fetch",
+      "move": "track",
+      "angle": 1,
+      "narration": "Người xem tải các đoạn video qua HTTP rồi phát nối tiếp như một dòng nội dung liên tục.",
+      "transition": "focus-handoff",
+      "cameraFrom": 12833,
+      "cameraTo": 13017,
+      "cameraMove": "track",
+      "cameraId": "07.4.1"
+    },
+    {
+      "id": "07.4.2",
+      "chapter": 6,
+      "cue": "scene-07-line-04",
+      "from": 13017,
+      "to": 13200,
+      "subject": "screen",
+      "action": "play",
+      "move": "arc",
+      "angle": -1,
+      "narration": "Người xem tải các đoạn video qua HTTP rồi phát nối tiếp như một dòng nội dung liên tục.",
+      "transition": "match-action",
+      "cameraFrom": 13017,
+      "cameraTo": 13200,
+      "cameraMove": "arc",
+      "cameraId": "07.4.2"
+    },
+    {
+      "id": "07.5.1",
+      "chapter": 6,
+      "cue": "scene-07-line-05",
+      "from": 13200,
+      "to": 13386,
+      "subject": "buffer",
+      "action": "fill",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Việc chia nhỏ này giúp hệ thống phân phối, lưu đệm và chuyển đổi chất lượng linh hoạt hơn.",
+      "transition": "focus-handoff",
+      "cameraFrom": 13200,
+      "cameraTo": 13386,
+      "cameraMove": "arc",
+      "cameraId": "07.5.1"
+    },
+    {
+      "id": "07.5.2",
+      "chapter": 6,
+      "cue": "scene-07-line-05",
+      "from": 13386,
+      "to": 13572,
+      "subject": "renditions",
+      "action": "switch",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Việc chia nhỏ này giúp hệ thống phân phối, lưu đệm và chuyển đổi chất lượng linh hoạt hơn.",
+      "transition": "match-action",
+      "cameraFrom": 13386,
+      "cameraTo": 13572,
+      "cameraMove": "crane",
+      "cameraId": "07.5.2"
+    },
+    {
+      "id": "08.1.1",
+      "chapter": 7,
+      "cue": "scene-08-line-01",
+      "from": 13572,
+      "to": 13790,
+      "subject": "origin",
+      "action": "queue",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Nếu hàng nghìn hay hàng triệu người cùng xem, máy chủ gốc không thể tự gửi toàn bộ dữ liệu đến từng người một cách hiệu quả.",
+      "transition": "focus-handoff",
+      "cameraFrom": 13572,
+      "cameraTo": 13790,
+      "cameraMove": "crane",
+      "cameraId": "08.1.1"
+    },
+    {
+      "id": "08.1.2",
+      "chapter": 7,
+      "cue": "scene-08-line-01",
+      "from": 13790,
+      "to": 14007,
+      "subject": "neighborhood",
+      "action": "receive",
+      "move": "dolly",
+      "angle": -1,
+      "narration": "Nếu hàng nghìn hay hàng triệu người cùng xem, máy chủ gốc không thể tự gửi toàn bộ dữ liệu đến từng người một cách hiệu quả.",
+      "transition": "match-action",
+      "cameraFrom": 13790,
+      "cameraTo": 14007,
+      "cameraMove": "dolly",
+      "cameraId": "08.1.2"
+    },
+    {
+      "id": "08.2.1",
+      "chapter": 7,
+      "cue": "scene-08-line-02",
+      "from": 14007,
+      "to": 14310,
+      "subject": "edges",
+      "action": "distribute",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Đây là lúc CDN, hay mạng phân phối nội dung, phát huy vai trò.",
+      "transition": "focus-handoff",
+      "cameraFrom": 14007,
+      "cameraTo": 14310,
+      "cameraMove": "dolly",
+      "cameraId": "08.2.1"
+    },
+    {
+      "id": "08.3.1",
+      "chapter": 7,
+      "cue": "scene-08-line-03",
+      "from": 14310,
+      "to": 14600,
+      "subject": "neighborhood",
+      "action": "reveal",
+      "move": "track",
+      "angle": 1,
+      "narration": "CDN có nhiều điểm phân phối nằm ở những vị trí khác nhau.",
+      "transition": "focus-handoff",
+      "cameraFrom": 14310,
+      "cameraTo": 14600,
+      "cameraMove": "track",
+      "cameraId": "08.3.1"
+    },
+    {
+      "id": "08.4.1",
+      "chapter": 7,
+      "cue": "scene-08-line-04",
+      "from": 14600,
+      "to": 14788,
+      "subject": "edge",
+      "action": "cache",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Nội dung được chuyển đến hoặc lưu tại các điểm biên, rồi phục vụ người xem từ vị trí phù hợp.",
+      "transition": "focus-handoff",
+      "cameraFrom": 14600,
+      "cameraTo": 14788,
+      "cameraMove": "arc",
+      "cameraId": "08.4.1"
+    },
+    {
+      "id": "08.4.2",
+      "chapter": 7,
+      "cue": "scene-08-line-04",
+      "from": 14788,
+      "to": 14976,
+      "subject": "homes",
+      "action": "receive",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Nội dung được chuyển đến hoặc lưu tại các điểm biên, rồi phục vụ người xem từ vị trí phù hợp.",
+      "transition": "match-action",
+      "cameraFrom": 14788,
+      "cameraTo": 14976,
+      "cameraMove": "crane",
+      "cameraId": "08.4.2"
+    },
+    {
+      "id": "08.5.1",
+      "chapter": 7,
+      "cue": "scene-08-line-05",
+      "from": 14976,
+      "to": 15158,
+      "subject": "origin",
+      "action": "release",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Nhờ vậy, tải trên máy chủ gốc giảm xuống và thời gian chờ có thể ngắn hơn.",
+      "transition": "focus-handoff",
+      "cameraFrom": 14976,
+      "cameraTo": 15158,
+      "cameraMove": "crane",
+      "cameraId": "08.5.1"
+    },
+    {
+      "id": "08.5.2",
+      "chapter": 7,
+      "cue": "scene-08-line-05",
+      "from": 15158,
+      "to": 15339,
+      "subject": "edges",
+      "action": "serve",
+      "move": "dolly",
+      "angle": -1,
+      "narration": "Nhờ vậy, tải trên máy chủ gốc giảm xuống và thời gian chờ có thể ngắn hơn.",
+      "transition": "match-action",
+      "cameraFrom": 15158,
+      "cameraTo": 15339,
+      "cameraMove": "dolly",
+      "cameraId": "08.5.2"
+    },
+    {
+      "id": "09.1.1",
+      "chapter": 8,
+      "cue": "scene-09-line-01",
+      "from": 15339,
+      "to": 15556,
+      "subject": "viewer",
+      "action": "inspect",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Vậy ai quyết định người xem nhận bản chất lượng nào?",
+      "transition": "focus-handoff",
+      "cameraFrom": 15339,
+      "cameraTo": 15556,
+      "cameraMove": "dolly",
+      "cameraId": "09.1.1"
+    },
+    {
+      "id": "09.2.1",
+      "chapter": 8,
+      "cue": "scene-09-line-02",
+      "from": 15556,
+      "to": 15783,
+      "subject": "meter",
+      "action": "monitor",
+      "move": "track",
+      "angle": 1,
+      "narration": "Trong adaptive bitrate streaming, trình phát liên tục quan sát tốc độ tải, lượng dữ liệu trong buffer và tình trạng phát.",
+      "transition": "focus-handoff",
+      "cameraFrom": 15556,
+      "cameraTo": 15783,
+      "cameraMove": "track",
+      "cameraId": "09.2.1"
+    },
+    {
+      "id": "09.2.2",
+      "chapter": 8,
+      "cue": "scene-09-line-02",
+      "from": 15783,
+      "to": 16009,
+      "subject": "buffer",
+      "action": "fill",
+      "move": "arc",
+      "angle": -1,
+      "narration": "Trong adaptive bitrate streaming, trình phát liên tục quan sát tốc độ tải, lượng dữ liệu trong buffer và tình trạng phát.",
+      "transition": "match-action",
+      "cameraFrom": 15783,
+      "cameraTo": 16009,
+      "cameraMove": "arc",
+      "cameraId": "09.2.2"
+    },
+    {
+      "id": "09.3.1",
+      "chapter": 8,
+      "cue": "scene-09-line-03",
+      "from": 16009,
+      "to": 16267,
+      "subject": "high",
+      "action": "upgrade",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Khi mạng đủ nhanh, nó có thể chọn bản bitrate cao hơn.",
+      "transition": "focus-handoff",
+      "cameraFrom": 16009,
+      "cameraTo": 16267,
+      "cameraMove": "arc",
+      "cameraId": "09.3.1"
+    },
+    {
+      "id": "09.4.1",
+      "chapter": 8,
+      "cue": "scene-09-line-04",
+      "from": 16267,
+      "to": 16562,
+      "subject": "low",
+      "action": "downgrade",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Khi mạng chậm hoặc buffer sắp cạn, nó chuyển xuống bản nhẹ hơn.",
+      "transition": "focus-handoff",
+      "cameraFrom": 16267,
+      "cameraTo": 16562,
+      "cameraMove": "crane",
+      "cameraId": "09.4.1"
+    },
+    {
+      "id": "09.5.1",
+      "chapter": 8,
+      "cue": "scene-09-line-05",
+      "from": 16562,
+      "to": 16856,
+      "subject": "selector",
+      "action": "switch",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Đây là Adaptive Bitrate Streaming, thường gọi tắt là A B R.",
+      "transition": "focus-handoff",
+      "cameraFrom": 16562,
+      "cameraTo": 16856,
+      "cameraMove": "dolly",
+      "cameraId": "09.5.1"
+    },
+    {
+      "id": "09.6.1",
+      "chapter": 8,
+      "cue": "scene-09-line-06",
+      "from": 16856,
+      "to": 17058,
+      "subject": "screen",
+      "action": "play",
+      "move": "track",
+      "angle": 1,
+      "narration": "Người xem có thể thấy chất lượng thay đổi, nhưng mục tiêu chính là tránh đứng hình và giữ dòng phát ổn định.",
+      "transition": "focus-handoff",
+      "cameraFrom": 16856,
+      "cameraTo": 17058,
+      "cameraMove": "track",
+      "cameraId": "09.6.1"
+    },
+    {
+      "id": "09.6.2",
+      "chapter": 8,
+      "cue": "scene-09-line-06",
+      "from": 17058,
+      "to": 17260,
+      "subject": "viewer",
+      "action": "relax",
+      "move": "arc",
+      "angle": -1,
+      "narration": "Người xem có thể thấy chất lượng thay đổi, nhưng mục tiêu chính là tránh đứng hình và giữ dòng phát ổn định.",
+      "transition": "match-action",
+      "cameraFrom": 17058,
+      "cameraTo": 17260,
+      "cameraMove": "arc",
+      "cameraId": "09.6.2"
+    },
+    {
+      "id": "10.1.1",
+      "chapter": 9,
+      "cue": "scene-10-line-01",
+      "from": 17260,
+      "to": 17534,
+      "subject": "devices",
+      "action": "play",
+      "move": "track",
+      "angle": 1,
+      "narration": "Cuối hành trình là player trên điện thoại, máy tính hoặc TV.",
+      "transition": "focus-handoff",
+      "cameraFrom": 17260,
+      "cameraTo": 17534,
+      "cameraMove": "track",
+      "cameraId": "10.1.1"
+    },
+    {
+      "id": "10.2.1",
+      "chapter": 9,
+      "cue": "scene-10-line-02",
+      "from": 17534,
+      "to": 17734,
+      "subject": "playlist",
+      "action": "fetch",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Player đọc playlist, tải các đoạn video, giải mã hình ảnh và âm thanh, đồng bộ chúng rồi đưa lên màn hình.",
+      "transition": "focus-handoff",
+      "cameraFrom": 17534,
+      "cameraTo": 17734,
+      "cameraMove": "arc",
+      "cameraId": "10.2.1"
+    },
+    {
+      "id": "10.2.2",
+      "chapter": 9,
+      "cue": "scene-10-line-02",
+      "from": 17734,
+      "to": 17933,
+      "subject": "decoder",
+      "action": "decode",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Player đọc playlist, tải các đoạn video, giải mã hình ảnh và âm thanh, đồng bộ chúng rồi đưa lên màn hình.",
+      "transition": "match-action",
+      "cameraFrom": 17734,
+      "cameraTo": 17933,
+      "cameraMove": "crane",
+      "cameraId": "10.2.2"
+    },
+    {
+      "id": "10.3.1",
+      "chapter": 9,
+      "cue": "scene-10-line-03",
+      "from": 17933,
+      "to": 18200,
+      "subject": "buffer",
+      "action": "fill",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Buffer giữ trước một lượng dữ liệu để bù cho những dao động của mạng.",
+      "transition": "focus-handoff",
+      "cameraFrom": 17933,
+      "cameraTo": 18489,
+      "cameraMove": "crane",
+      "cameraId": "10.3.1"
+    },
+    {
+      "id": "10.4.1",
+      "chapter": 9,
+      "cue": "scene-10-line-04",
+      "from": 18200,
+      "to": 18489,
+      "subject": "buffer",
+      "action": "delay",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Buffer lớn thường giúp phát ổn định hơn, nhưng có thể làm tăng độ trễ.",
+      "transition": "focus-handoff",
+      "cameraFrom": 17933,
+      "cameraTo": 18489,
+      "cameraMove": "crane",
+      "cameraId": "10.3.1"
+    },
+    {
+      "id": "10.5.1",
+      "chapter": 9,
+      "cue": "scene-10-line-05",
+      "from": 18489,
+      "to": 18701,
+      "subject": "viewer",
+      "action": "relax",
+      "move": "track",
+      "angle": 1,
+      "narration": "Bởi vậy, livestream luôn phải cân bằng giữa chất lượng hình ảnh, độ mượt và cảm giác gần thời gian thực.",
+      "transition": "focus-handoff",
+      "cameraFrom": 18489,
+      "cameraTo": 18701,
+      "cameraMove": "track",
+      "cameraId": "10.5.1"
+    },
+    {
+      "id": "10.5.2",
+      "chapter": 9,
+      "cue": "scene-10-line-05",
+      "from": 18701,
+      "to": 18912,
+      "subject": "screen",
+      "action": "play",
+      "move": "arc",
+      "angle": -1,
+      "narration": "Bởi vậy, livestream luôn phải cân bằng giữa chất lượng hình ảnh, độ mượt và cảm giác gần thời gian thực.",
+      "transition": "match-action",
+      "cameraFrom": 18701,
+      "cameraTo": 18912,
+      "cameraMove": "arc",
+      "cameraId": "10.5.2"
+    },
+    {
+      "id": "11.1.1",
+      "chapter": 10,
+      "cue": "scene-11-line-01",
+      "from": 18912,
+      "to": 19139,
+      "subject": "clocks",
+      "action": "delay",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Độ trễ còn phụ thuộc vào encoder, cách truyền, kích thước đoạn, quá trình xử lý trên server và buffer của player.",
+      "transition": "focus-handoff",
+      "cameraFrom": 18912,
+      "cameraTo": 19139,
+      "cameraMove": "arc",
+      "cameraId": "11.1.1"
+    },
+    {
+      "id": "11.1.2",
+      "chapter": 10,
+      "cue": "scene-11-line-01",
+      "from": 19139,
+      "to": 19365,
+      "subject": "pipeline",
+      "action": "follow",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Độ trễ còn phụ thuộc vào encoder, cách truyền, kích thước đoạn, quá trình xử lý trên server và buffer của player.",
+      "transition": "match-action",
+      "cameraFrom": 19139,
+      "cameraTo": 19365,
+      "cameraMove": "crane",
+      "cameraId": "11.1.2"
+    },
+    {
+      "id": "11.2.1",
+      "chapter": 10,
+      "cue": "scene-11-line-02",
+      "from": 19365,
+      "to": 19722,
+      "subject": "neighborhood",
+      "action": "distribute",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Với nội dung phát cho đông người, HLS và CDN giúp mở rộng quy mô.",
+      "transition": "focus-handoff",
+      "cameraFrom": 19365,
+      "cameraTo": 19722,
+      "cameraMove": "crane",
+      "cameraId": "11.2.1"
+    },
+    {
+      "id": "11.3.1",
+      "chapter": 10,
+      "cue": "scene-11-line-03",
+      "from": 19722,
+      "to": 19919,
+      "subject": "call",
+      "action": "reply",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Với những ứng dụng cần tương tác hai chiều gần như tức thì, các công nghệ như WebRTC thường được cân nhắc.",
+      "transition": "focus-handoff",
+      "cameraFrom": 19722,
+      "cameraTo": 19919,
+      "cameraMove": "dolly",
+      "cameraId": "11.3.1"
+    },
+    {
+      "id": "11.3.2",
+      "chapter": 10,
+      "cue": "scene-11-line-03",
+      "from": 19919,
+      "to": 20115,
+      "subject": "peer",
+      "action": "receive",
+      "move": "track",
+      "angle": -1,
+      "narration": "Với những ứng dụng cần tương tác hai chiều gần như tức thì, các công nghệ như WebRTC thường được cân nhắc.",
+      "transition": "match-action",
+      "cameraFrom": 19919,
+      "cameraTo": 20115,
+      "cameraMove": "track",
+      "cameraId": "11.3.2"
+    },
+    {
+      "id": "11.4.1",
+      "chapter": 10,
+      "cue": "scene-11-line-04",
+      "from": 20115,
+      "to": 20355,
+      "subject": "console",
+      "action": "compare",
+      "move": "track",
+      "angle": 1,
+      "narration": "Không có một giao thức duy nhất phù hợp cho mọi mục đích.",
+      "transition": "focus-handoff",
+      "cameraFrom": 20115,
+      "cameraTo": 20355,
+      "cameraMove": "track",
+      "cameraId": "11.4.1"
+    },
+    {
+      "id": "11.5.1",
+      "chapter": 10,
+      "cue": "scene-11-line-05",
+      "from": 20355,
+      "to": 20544,
+      "subject": "campus",
+      "action": "reveal",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Kiến trúc được lựa chọn theo yêu cầu về chất lượng, độ trễ, khả năng mở rộng và thiết bị.",
+      "transition": "focus-handoff",
+      "cameraFrom": 20355,
+      "cameraTo": 20544,
+      "cameraMove": "arc",
+      "cameraId": "11.5.1"
+    },
+    {
+      "id": "11.5.2",
+      "chapter": 10,
+      "cue": "scene-11-line-05",
+      "from": 20544,
+      "to": 20732,
+      "subject": "viewer",
+      "action": "relax",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Kiến trúc được lựa chọn theo yêu cầu về chất lượng, độ trễ, khả năng mở rộng và thiết bị.",
+      "transition": "match-action",
+      "cameraFrom": 20544,
+      "cameraTo": 20732,
+      "cameraMove": "crane",
+      "cameraId": "11.5.2"
+    },
+    {
+      "id": "12.1.1",
+      "chapter": 11,
+      "cue": "scene-12-line-01",
+      "from": 20732,
+      "to": 20999,
+      "subject": "button",
+      "action": "press",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Vì vậy, nút Live không đơn giản là gửi hình ảnh lên Internet.",
+      "transition": "focus-handoff",
+      "cameraFrom": 20732,
+      "cameraTo": 20999,
+      "cameraMove": "crane",
+      "cameraId": "12.1.1"
+    },
+    {
+      "id": "12.2.1",
+      "chapter": 11,
+      "cue": "scene-12-line-02",
+      "from": 20999,
+      "to": 21251,
+      "subject": "camera",
+      "action": "capture",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Nó khởi động một chuỗi công nghệ: camera và microphone thu tín hiệu, encoder nén dữ liệu, giao thức đưa stream đến hệ thống tiếp nhận,",
+      "transition": "focus-handoff",
+      "cameraFrom": 20999,
+      "cameraTo": 21251,
+      "cameraMove": "dolly",
+      "cameraId": "12.2.1"
+    },
+    {
+      "id": "12.2.2",
+      "chapter": 11,
+      "cue": "scene-12-line-02",
+      "from": 21251,
+      "to": 21502,
+      "subject": "encoder",
+      "action": "process",
+      "move": "track",
+      "angle": -1,
+      "narration": "Nó khởi động một chuỗi công nghệ: camera và microphone thu tín hiệu, encoder nén dữ liệu, giao thức đưa stream đến hệ thống tiếp nhận,",
+      "transition": "match-action",
+      "cameraFrom": 21251,
+      "cameraTo": 21502,
+      "cameraMove": "track",
+      "cameraId": "12.2.2"
+    },
+    {
+      "id": "12.3.1",
+      "chapter": 11,
+      "cue": "scene-12-line-03",
+      "from": 21502,
+      "to": 21720,
+      "subject": "ingest",
+      "action": "receive",
+      "move": "track",
+      "angle": 1,
+      "narration": "server xử lý, HLS đóng gói, CDN phân phối, và player tái tạo nội dung trên thiết bị người xem.",
+      "transition": "focus-handoff",
+      "cameraFrom": 21502,
+      "cameraTo": 21720,
+      "cameraMove": "track",
+      "cameraId": "12.3.1"
+    },
+    {
+      "id": "12.3.2",
+      "chapter": 11,
+      "cue": "scene-12-line-03",
+      "from": 21720,
+      "to": 21937,
+      "subject": "edge",
+      "action": "serve",
+      "move": "arc",
+      "angle": -1,
+      "narration": "server xử lý, HLS đóng gói, CDN phân phối, và player tái tạo nội dung trên thiết bị người xem.",
+      "transition": "match-action",
+      "cameraFrom": 21720,
+      "cameraTo": 21937,
+      "cameraMove": "arc",
+      "cameraId": "12.3.2"
+    },
+    {
+      "id": "12.4.1",
+      "chapter": 11,
+      "cue": "scene-12-line-04",
+      "from": 21937,
+      "to": 22175,
+      "subject": "campus",
+      "action": "reveal",
+      "move": "arc",
+      "angle": 1,
+      "narration": "Khi hiểu từng mắt xích, chúng ta sẽ hiểu vì sao một buổi livestream có thể mượt mà, rõ nét và đến được với hàng nghìn người cùng lúc.",
+      "transition": "focus-handoff",
+      "cameraFrom": 21937,
+      "cameraTo": 22175,
+      "cameraMove": "arc",
+      "cameraId": "12.4.1"
+    },
+    {
+      "id": "12.4.2",
+      "chapter": 11,
+      "cue": "scene-12-line-04",
+      "from": 22175,
+      "to": 22413,
+      "subject": "viewer",
+      "action": "relax",
+      "move": "crane",
+      "angle": -1,
+      "narration": "Khi hiểu từng mắt xích, chúng ta sẽ hiểu vì sao một buổi livestream có thể mượt mà, rõ nét và đến được với hàng nghìn người cùng lúc.",
+      "transition": "match-action",
+      "cameraFrom": 22175,
+      "cameraTo": 22413,
+      "cameraMove": "crane",
+      "cameraId": "12.4.2"
+    },
+    {
+      "id": "12.5.1",
+      "chapter": 11,
+      "cue": "scene-12-line-05",
+      "from": 22413,
+      "to": 22645,
+      "subject": "studio",
+      "action": "return",
+      "move": "crane",
+      "angle": 1,
+      "narration": "Đó chính là thế giới phía sau nút Live.",
+      "transition": "focus-handoff",
+      "cameraFrom": 22413,
+      "cameraTo": 22645,
+      "cameraMove": "crane",
+      "cameraId": "12.5.1"
+    },
+    {
+      "id": "credits",
+      "chapter": 12,
+      "cue": "credits",
+      "from": 22645,
+      "to": 24145,
+      "subject": "credits",
+      "action": "hold",
+      "move": "dolly",
+      "angle": 1,
+      "narration": "Nhóm 6 · công nghệ và nguồn",
+      "transition": "pullback",
+      "cameraFrom": 22645,
+      "cameraTo": 24145,
+      "cameraMove": "dolly",
+      "cameraId": "credits"
+    }
+  ]
+}

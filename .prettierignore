@@ -1,0 +1,6 @@
+node_modules/
+.cache/
+output/
+public/
+.agents/
+package-lock.json
